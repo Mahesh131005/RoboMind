@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0.0",
+  "scope_disclaimer": "Learned object-centric state-space dynamics model (not a video-generative model or end-to-end VLA).",
+  "prediction_horizon_s": 0.10,
+  "mujoco_timestep_s": 0.002,
+  "steps_per_horizon": 50,
+  "object_order": ["cube_red", "cube_blue", "cube_green", "cube_yellow"],
+  "state_encoder": {
+    "min_velocity_dt_s": 0.005,
+    "max_velocity_dt_s": 2.0,
+    "max_estimated_speed_m_s": 2.0
+  },
+  "data_collection": {
+    "target_transitions": 6000,
+    "seed": 202606,
+    "num_pick_place_episodes": 16,
+    "num_multi_object_episodes": 6,
+    "num_push_contact_episodes": 20,
+    "num_free_and_release_episodes": 8,
+    "domain_randomization_mass_range": [0.06, 0.11],
+    "domain_randomization_friction_range": [0.75, 1.25]
+  },
+  "dataset": {
+    "train_ratio": 0.70,
+    "val_ratio": 0.15,
+    "test_ratio": 0.15,
+    "split_seed": 42
+  },
+  "model": {
+    "hidden_dims": [256, 256, 256],
+    "dropout": 0.0,
+    "loss_type": "smooth_l1",
+    "smooth_l1_beta": 0.0005,
+    "velocity_loss_weight": 0.20
+  },
+  "training": {
+    "epochs": 120,
+    "batch_size": 256,
+    "learning_rate": 0.0015,
+    "weight_decay": 0.000001,
+    "early_stopping_patience": 20,
+    "ensemble_seeds": [101, 202, 303]
+  },
+  "uncertainty": {
+    "high_pos_std_threshold_m": 0.005,
+    "high_vel_std_threshold_m_s": 0.05
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0.0",
+  "reference_frame_policy": {
+    "default_frame": "OVERVIEW_CAMERA",
+    "supported_frames": ["OVERVIEW_CAMERA", "WORLD", "ROBOT_BASE"],
+    "robot_frame_keywords": [
+      "in robot base frame",
+      "in robot frame",
+      "relative to the robot",
+      "relative to robot",
+      "from the robot",
+      "robot base",
+      "robot frame"
+    ],
+    "world_frame_keywords": [
+      "in world frame",
+      "in world coordinates",
+      "in global frame",
+      "world frame",
+      "world coordinates"
+    ],
+    "camera_frame_keywords": [
+      "in camera frame",
+      "from the camera",
+      "overview camera",
+      "camera frame"
+    ]
+  },
+  "supported_categories": ["cube", "container", "object"],
+  "supported_colors": ["red", "blue", "green", "yellow", "purple"],
+  "filler_prefixes": [
+    "could you please",
+    "would you please",
+    "can you please",
+    "could you",
+    "would you",
+    "can you",
+    "go ahead and",
+    "please"
+  ],
+  "filler_words": ["please", "kindly", "just", "now", "carefully", "quickly"],
+  "action_synonyms": {
+    "grab": "pick up",
+    "grasp": "pick up",
+    "collect": "pick up",
+    "lift": "pick up",
+    "shift": "move",
+    "position": "place"
+  },
+  "object_synonyms": {
+    "blocks": "cubes",
+    "block": "cube",
+    "boxes": "containers",
+    "box": "container",
+    "bins": "containers",
+    "bin": "container",
+    "trays": "containers",
+    "tray": "container",
+    "items": "objects",
+    "item": "object",
+    "things": "objects",
+    "thing": "object"
+  },
+  "spatial_synonyms": {
+    "adjacent to": "next to",
+    "close to": "next to",
+    "beside": "next to",
+    "near": "next to",
+    "inside of": "in",
+    "inside": "in",
+    "into": "in",
+    "on top of": "on",
+    "onto": "on",
+    "in back of": "behind"
+  },
+  "deictic_tokens": ["it", "this", "that", "there", "here", "them"]
+}

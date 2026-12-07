@@ -1,0 +1,347 @@
+{
+  "num_paired_trials": 10,
+  "summary": {
+    "baseline_stage4_5b": {
+      "success_count": 9,
+      "success_rate": 0.9,
+      "mean_camera_placement_error_m": 0.01035,
+      "total_safety_stops": 1,
+      "mean_planning_time_ms": 0.99,
+      "mean_execution_time_s": 2.998
+    },
+    "model_based_stage7": {
+      "success_count": 10,
+      "success_rate": 1.0,
+      "mean_camera_placement_error_m": 0.0101,
+      "total_safety_stops": 0,
+      "total_recovery_attempts": 1,
+      "recovery_success_rate": 1.0,
+      "model_fallback_frequency": 0.1,
+      "mean_prediction_residual_m": 0.03683,
+      "mean_planning_time_ms": 95.0,
+      "mean_execution_time_s": 3.143
+    }
+  },
+  "trials": [
+    {
+      "trial_id": "trial_01_next_to",
+      "category": "next_to",
+      "instruction": "Move the red cube next to the blue cube",
+      "disturbance_mode": "none",
+      "baseline_stage4_5b": {
+        "success": true,
+        "status": "SUCCESS",
+        "completed_tasks": 1,
+        "total_tasks": 1,
+        "camera_placement_error_m": 0.006891047158155887,
+        "gt_final_xy_error_m": 0.00202,
+        "safety_stops": 0,
+        "planning_time_ms": 3.26,
+        "execution_time_s": 1.543
+      },
+      "model_based_stage7": {
+        "success": true,
+        "status": "SUCCESS",
+        "completed_tasks": 1,
+        "total_tasks": 1,
+        "selected_candidate": "cand_02_left",
+        "num_candidates": 4,
+        "camera_placement_error_m": 0.006283975399260954,
+        "safety_stops": 0,
+        "recovery_attempts": 0,
+        "model_fallback_triggered": false,
+        "mean_prediction_residual_m": 0.00628,
+        "planning_time_ms": 347.96,
+        "execution_time_s": 2.403
+      }
+    },
+    {
+      "trial_id": "trial_02_left_right",
+      "category": "left_right",
+      "instruction": "Move the blue cube to the right of the green cube",
+      "disturbance_mode": "none",
+      "baseline_stage4_5b": {
+        "success": true,
+        "status": "SUCCESS",
+        "completed_tasks": 1,
+        "total_tasks": 1,
+        "camera_placement_error_m": 0.006649116199051842,
+        "gt_final_xy_error_m": 0.00239,
+        "safety_stops": 0,
+        "planning_time_ms": 1.3,
+        "execution_time_s": 1.586
+      },
+      "model_based_stage7": {
+        "success": true,
+        "status": "SUCCESS",
+        "completed_tasks": 1,
+        "total_tasks": 1,
+        "selected_candidate": "cand_02_clearance_20mm",
+        "num_candidates": 2,
+        "camera_placement_error_m": 0.00720825214610478,
+        "safety_stops": 0,
+        "recovery_attempts": 0,
+        "model_fallback_triggered": false,
+        "mean_prediction_residual_m": 0.00721,
+        "planning_time_ms": 72.2,
+        "execution_time_s": 1.797
+      }
+    },
+    {
+      "trial_id": "trial_03_nearest",
+      "category": "nearest_object",
+      "instruction": "Move the nearest object to the left",
+      "disturbance_mode": "none",
+      "baseline_stage4_5b": {
+        "success": true,
+        "status": "SUCCESS",
+        "completed_tasks": 1,
+        "total_tasks": 1,
+        "camera_placement_error_m": 0.011027665343732368,
+        "gt_final_xy_error_m": 0.00239,
+        "safety_stops": 0,
+        "planning_time_ms": 0.57,
+        "execution_time_s": 1.534
+      },
+      "model_based_stage7": {
+        "success": true,
+        "status": "SUCCESS",
+        "completed_tasks": 1,
+        "total_tasks": 1,
+        "selected_candidate": "cand_01_nominal",
+        "num_candidates": 2,
+        "camera_placement_error_m": 0.011027665343732368,
+        "safety_stops": 0,
+        "recovery_attempts": 0,
+        "model_fallback_triggered": false,
+        "mean_prediction_residual_m": 0.01103,
+        "planning_time_ms": 52.39,
+        "execution_time_s": 1.632
+      }
+    },
+    {
+      "trial_id": "trial_04_container_single",
+      "category": "container_single",
+      "instruction": "Pick up the yellow cube and place it inside the container",
+      "disturbance_mode": "none",
+      "baseline_stage4_5b": {
+        "success": true,
+        "status": "SUCCESS",
+        "completed_tasks": 1,
+        "total_tasks": 1,
+        "camera_placement_error_m": 0.018787454128115305,
+        "gt_final_xy_error_m": 0.00201,
+        "safety_stops": 0,
+        "planning_time_ms": 0.86,
+        "execution_time_s": 3.411
+      },
+      "model_based_stage7": {
+        "success": true,
+        "status": "SUCCESS",
+        "completed_tasks": 1,
+        "total_tasks": 1,
+        "selected_candidate": "cand_02_slot_2",
+        "num_candidates": 4,
+        "camera_placement_error_m": 0.0186088792269583,
+        "safety_stops": 0,
+        "recovery_attempts": 0,
+        "model_fallback_triggered": false,
+        "mean_prediction_residual_m": 0.01861,
+        "planning_time_ms": 95.33,
+        "execution_time_s": 3.468
+      }
+    },
+    {
+      "trial_id": "trial_05_stack",
+      "category": "stacking",
+      "instruction": "Place the red cube on top of the blue cube",
+      "disturbance_mode": "none",
+      "baseline_stage4_5b": {
+        "success": true,
+        "status": "SUCCESS",
+        "completed_tasks": 1,
+        "total_tasks": 1,
+        "camera_placement_error_m": 0.008063532981909538,
+        "gt_final_xy_error_m": 0.00208,
+        "safety_stops": 0,
+        "planning_time_ms": 0.5,
+        "execution_time_s": 1.559
+      },
+      "model_based_stage7": {
+        "success": true,
+        "status": "SUCCESS",
+        "completed_tasks": 1,
+        "total_tasks": 1,
+        "selected_candidate": "cand_01_nominal",
+        "num_candidates": 1,
+        "camera_placement_error_m": 0.008063532981909538,
+        "safety_stops": 0,
+        "recovery_attempts": 0,
+        "model_fallback_triggered": false,
+        "mean_prediction_residual_m": 0.03466,
+        "planning_time_ms": 25.14,
+        "execution_time_s": 1.643
+      }
+    },
+    {
+      "trial_id": "trial_06_container_all",
+      "category": "container_multi_object",
+      "instruction": "Put all cubes inside the container",
+      "disturbance_mode": "none",
+      "baseline_stage4_5b": {
+        "success": true,
+        "status": "SUCCESS",
+        "completed_tasks": 4,
+        "total_tasks": 4,
+        "camera_placement_error_m": 0.017346640913784062,
+        "gt_final_xy_error_m": 0.0021,
+        "safety_stops": 0,
+        "planning_time_ms": 0.79,
+        "execution_time_s": 14.85
+      },
+      "model_based_stage7": {
+        "success": true,
+        "status": "SUCCESS",
+        "completed_tasks": 4,
+        "total_tasks": 4,
+        "selected_candidate": "cand_03_left_to_right_y",
+        "num_candidates": 4,
+        "camera_placement_error_m": 0.016360635922965834,
+        "safety_stops": 0,
+        "recovery_attempts": 0,
+        "model_fallback_triggered": false,
+        "mean_prediction_residual_m": 0.0163625,
+        "planning_time_ms": 111.61,
+        "execution_time_s": 14.51
+      }
+    },
+    {
+      "trial_id": "trial_07_perturbed_layout_a",
+      "category": "perturbed_positions",
+      "instruction": "Move the blue cube next to the green cube",
+      "disturbance_mode": "none",
+      "baseline_stage4_5b": {
+        "success": true,
+        "status": "SUCCESS",
+        "completed_tasks": 1,
+        "total_tasks": 1,
+        "camera_placement_error_m": 0.007845492649690351,
+        "gt_final_xy_error_m": 0.002,
+        "safety_stops": 0,
+        "planning_time_ms": 0.79,
+        "execution_time_s": 1.354
+      },
+      "model_based_stage7": {
+        "success": true,
+        "status": "SUCCESS",
+        "completed_tasks": 1,
+        "total_tasks": 1,
+        "selected_candidate": "cand_04_behind",
+        "num_candidates": 3,
+        "camera_placement_error_m": 0.007770816052943395,
+        "safety_stops": 0,
+        "recovery_attempts": 0,
+        "model_fallback_triggered": false,
+        "mean_prediction_residual_m": 0.00777,
+        "planning_time_ms": 73.71,
+        "execution_time_s": 1.469
+      }
+    },
+    {
+      "trial_id": "trial_08_perturbed_layout_b",
+      "category": "perturbed_positions",
+      "instruction": "Move the nearest object to the right",
+      "disturbance_mode": "none",
+      "baseline_stage4_5b": {
+        "success": true,
+        "status": "SUCCESS",
+        "completed_tasks": 1,
+        "total_tasks": 1,
+        "camera_placement_error_m": 0.008710588907218758,
+        "gt_final_xy_error_m": 0.00179,
+        "safety_stops": 0,
+        "planning_time_ms": 0.42,
+        "execution_time_s": 1.364
+      },
+      "model_based_stage7": {
+        "success": true,
+        "status": "SUCCESS",
+        "completed_tasks": 1,
+        "total_tasks": 1,
+        "selected_candidate": "cand_02_clearance_20mm",
+        "num_candidates": 2,
+        "camera_placement_error_m": 0.008245821688264578,
+        "safety_stops": 0,
+        "recovery_attempts": 0,
+        "model_fallback_triggered": false,
+        "mean_prediction_residual_m": 0.00825,
+        "planning_time_ms": 39.53,
+        "execution_time_s": 1.437
+      }
+    },
+    {
+      "trial_id": "trial_09_occupied_slot_recovery",
+      "category": "occupied_slot_recovery",
+      "instruction": "Move the red cube next to the blue cube",
+      "disturbance_mode": "pre_place_occupy",
+      "baseline_stage4_5b": {
+        "success": false,
+        "status": "FAILED",
+        "completed_tasks": 0,
+        "total_tasks": 1,
+        "camera_placement_error_m": null,
+        "gt_final_xy_error_m": 0.00191,
+        "safety_stops": 1,
+        "planning_time_ms": 0.77,
+        "execution_time_s": 1.0
+      },
+      "model_based_stage7": {
+        "success": true,
+        "status": "SUCCESS",
+        "completed_tasks": 1,
+        "total_tasks": 1,
+        "selected_candidate": "cand_02_left",
+        "num_candidates": 4,
+        "camera_placement_error_m": 0.009605204838749512,
+        "safety_stops": 0,
+        "recovery_attempts": 1,
+        "model_fallback_triggered": true,
+        "mean_prediction_residual_m": 0.25032,
+        "planning_time_ms": 84.04,
+        "execution_time_s": 1.522
+      }
+    },
+    {
+      "trial_id": "trial_10_displaced_object_recovery",
+      "category": "displaced_object_recovery",
+      "instruction": "Move the red cube to the left",
+      "disturbance_mode": "pre_pick_shift",
+      "baseline_stage4_5b": {
+        "success": true,
+        "status": "SUCCESS",
+        "completed_tasks": 1,
+        "total_tasks": 1,
+        "camera_placement_error_m": 0.007793381743048811,
+        "gt_final_xy_error_m": 0.00232,
+        "safety_stops": 0,
+        "planning_time_ms": 0.64,
+        "execution_time_s": 1.78
+      },
+      "model_based_stage7": {
+        "success": true,
+        "status": "SUCCESS",
+        "completed_tasks": 1,
+        "total_tasks": 1,
+        "selected_candidate": "cand_01_nominal",
+        "num_candidates": 2,
+        "camera_placement_error_m": 0.007795352924266491,
+        "safety_stops": 0,
+        "recovery_attempts": 0,
+        "model_fallback_triggered": false,
+        "mean_prediction_residual_m": 0.0078,
+        "planning_time_ms": 48.06,
+        "execution_time_s": 1.553
+      }
+    }
+  ]
+}

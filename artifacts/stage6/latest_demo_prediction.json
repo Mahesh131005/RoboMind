@@ -1,0 +1,155 @@
+{
+  "notice": "PREDICTED FUTURE STATE ONLY \u2014 actions were NOT executed on the robot during normal inference.",
+  "instruction": "Pick up the red cube and place it next to the blue cube",
+  "observation_source": "runtime_camera",
+  "one_step_prediction": {
+    "success": true,
+    "predicted_state": {
+      "predicted_timestamp": 0.31,
+      "prediction_horizon_seconds": 0.1,
+      "predicted_objects": [
+        {
+          "object_id": "cube_red",
+          "position_world": [
+            0.436251,
+            -0.197224,
+            0.024985
+          ],
+          "linear_velocity": [
+            0.000127,
+            -0.000112,
+            -1e-05
+          ],
+          "visible": true,
+          "object_type": "cube"
+        },
+        {
+          "object_id": "cube_blue",
+          "position_world": [
+            0.554893,
+            -0.136839,
+            0.024933
+          ],
+          "linear_velocity": [
+            8.8e-05,
+            7e-05,
+            6.5e-05
+          ],
+          "visible": true,
+          "object_type": "cube"
+        },
+        {
+          "object_id": "cube_green",
+          "position_world": [
+            0.435639,
+            0.042414,
+            0.024954
+          ],
+          "linear_velocity": [
+            -3e-05,
+            0.000163,
+            3e-06
+          ],
+          "visible": true,
+          "object_type": "cube"
+        },
+        {
+          "object_id": "cube_yellow",
+          "position_world": [
+            0.575513,
+            0.022321,
+            0.024955
+          ],
+          "linear_velocity": [
+            -5e-06,
+            1.7e-05,
+            1.3e-05
+          ],
+          "visible": true,
+          "object_type": "cube"
+        }
+      ],
+      "ensemble_uncertainty": {
+        "uncertainty_type": "empirical_ensemble_disagreement",
+        "is_calibrated_probability": false,
+        "num_models": 3,
+        "max_position_std_m": 0.00011977577378274873,
+        "mean_position_std_m": 8.797823102213442e-05,
+        "high_uncertainty_objects": [],
+        "per_object": {
+          "cube_red": {
+            "position_std_m": 0.00011977577378274873,
+            "velocity_std_m_s": 0.00041129355668090284,
+            "position_var_xyz": [
+              5.516816448114525e-10,
+              3.4385074787479653e-09,
+              1.0356047575044158e-08
+            ],
+            "high_uncertainty": false
+          },
+          "cube_blue": {
+            "position_std_m": 7.621334225405008e-05,
+            "velocity_std_m_s": 0.0002217919536633417,
+            "position_var_xyz": [
+              7.824105807685555e-10,
+              1.0674090084039634e-10,
+              4.919322282859184e-09
+            ],
+            "high_uncertainty": false
+          },
+          "cube_green": {
+            "position_std_m": 0.00011106237070634961,
+            "velocity_std_m_s": 0.000238913664361462,
+            "position_var_xyz": [
+              5.793241442120234e-09,
+              2.580570757082512e-10,
+              6.283551012842281e-09
+            ],
+            "high_uncertainty": false
+          },
+          "cube_yellow": {
+            "position_std_m": 4.486143006943166e-05,
+            "velocity_std_m_s": 0.00014370637654792517,
+            "position_var_xyz": [
+              5.94988336377611e-10,
+              3.190744057857131e-10,
+              1.098485191697307e-09
+            ],
+            "high_uncertainty": false
+          }
+        }
+      },
+      "warnings": []
+    },
+    "inference_time_ms": 162.5563,
+    "confidence_information": {
+      "device": "cuda",
+      "ensemble_size": 3,
+      "max_position_std_m": 0.00011977577378274873,
+      "is_high_uncertainty": false,
+      "observation_source": "runtime_camera"
+    },
+    "errors": []
+  },
+  "candidate_rollout_summary": {
+    "plan_id": "plan_4f641a3c",
+    "task_id": "task_01",
+    "subject_object_id": "cube_red",
+    "goal_position": [
+      0.6138179611273429,
+      -0.06883632523226627,
+      0.025
+    ],
+    "predicted_final_subject_pos": [
+      0.441151887178421,
+      -0.1737835556268692,
+      0.12436165660619736
+    ],
+    "predicted_goal_error_m": 0.22516712252005244,
+    "min_predicted_cube_separation_m": 0.1211,
+    "predicted_collision_risk": false,
+    "max_cumulative_uncertainty_m": 0.00628,
+    "num_rollout_steps": 59
+  },
+  "visualization_path": "F:\\Robots\\RoboMind-AI\\artifacts\\stage6\\prediction_preview.png"
+}

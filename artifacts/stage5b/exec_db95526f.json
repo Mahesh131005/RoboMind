@@ -1,0 +1,204 @@
+{
+  "execution_id": "exec_db95526f",
+  "plan_id": "plan_ab281f0c",
+  "success": true,
+  "status": "SUCCESS",
+  "original_instruction": "Place the red cube on top of the blue cube",
+  "completed_tasks": 1,
+  "total_tasks": 1,
+  "completed_actions": [
+    "step_001",
+    "step_002",
+    "step_003",
+    "step_004",
+    "step_005",
+    "step_006",
+    "step_007",
+    "step_008",
+    "step_009"
+  ],
+  "task_results": [
+    {
+      "task_id": "task_01",
+      "result": {
+        "success": true,
+        "status": "SUCCESS",
+        "operation": "PICK_AND_PLACE",
+        "object_id": "cube_red",
+        "planned_grasp_pos": [
+          0.4350286175696755,
+          -0.19610377702760295,
+          0.128
+        ],
+        "planned_placement_pos": [
+          0.5538284220698132,
+          -0.13523475652699923,
+          0.07500000000000001
+        ],
+        "observed_initial_pos": [
+          0.4350286175696755,
+          -0.19610377702760295,
+          0.025
+        ],
+        "observed_lifted_pos": [
+          0.4342916418503493,
+          -0.209146449742032,
+          0.20053225515166975
+        ],
+        "observed_final_pos": [
+          0.5466643691256609,
+          -0.13244313517069983,
+          0.0764178164833356
+        ],
+        "placement_error_m": 0.007818376299717407,
+        "grasp_verified": true,
+        "placement_verified": true,
+        "grasp_duration_s": 0.6451748999970732,
+        "place_duration_s": 0.9083987000049092,
+        "gripper_opening_width_m": 0.08000000037845814,
+        "ik_results": [
+          {
+            "stage": "approach_1",
+            "success": true,
+            "position_error_m": 0.00011897019013499763,
+            "orientation_error_rad": 4.968344634890283e-05,
+            "iterations": 2
+          },
+          {
+            "stage": "descend_1",
+            "success": true,
+            "position_error_m": 0.0009517141263756174,
+            "orientation_error_rad": 0.0004931478215063717,
+            "iterations": 1
+          },
+          {
+            "stage": "lift_1",
+            "success": true,
+            "position_error_m": 5.424274494984274e-05,
+            "orientation_error_rad": 1.9815959882106575e-05,
+            "iterations": 2
+          },
+          {
+            "stage": "transit",
+            "success": true,
+            "position_error_m": 0.00010555923296261484,
+            "orientation_error_rad": 2.1662398909881758e-05,
+            "iterations": 2
+          },
+          {
+            "stage": "descend_to_place",
+            "success": true,
+            "position_error_m": 7.15038258860542e-05,
+            "orientation_error_rad": 7.629505035130541e-06,
+            "iterations": 2
+          },
+          {
+            "stage": "retreat",
+            "success": true,
+            "position_error_m": 0.0006320592584485324,
+            "orientation_error_rad": 0.0002737522266148555,
+            "iterations": 1
+          },
+          {
+            "stage": "return_home",
+            "success": true,
+            "position_error_m": 0.00027947381244551253,
+            "orientation_error_rad": 5.52823218077013e-05,
+            "iterations": 2
+          }
+        ],
+        "trajectory_results": [
+          {
+            "stage": "approach_1",
+            "status": "COMPLETED",
+            "success": true,
+            "position_error_m": 0.000569534343505961,
+            "steps_executed": 986,
+            "max_tracking_error_rad": 0.1022204399698432,
+            "stop_reason": null
+          },
+          {
+            "stage": "descend_1",
+            "status": "COMPLETED",
+            "success": true,
+            "position_error_m": 0.0016800356523298961,
+            "steps_executed": 531,
+            "max_tracking_error_rad": 0.06815908381279978,
+            "stop_reason": null
+          },
+          {
+            "stage": "lift_1",
+            "status": "COMPLETED",
+            "success": true,
+            "position_error_m": 0.0012627478939307064,
+            "steps_executed": 531,
+            "max_tracking_error_rad": 0.08948797601925321,
+            "stop_reason": null
+          },
+          {
+            "stage": "transit",
+            "status": "COMPLETED",
+            "success": true,
+            "position_error_m": 0.0005064105686759984,
+            "steps_executed": 781,
+            "max_tracking_error_rad": 0.05049334943935069,
+            "stop_reason": null
+          },
+          {
+            "stage": "descend_to_place",
+            "status": "COMPLETED",
+            "success": true,
+            "position_error_m": 0.0012552630814665173,
+            "steps_executed": 531,
+            "max_tracking_error_rad": 0.08106769684710091,
+            "stop_reason": null
+          },
+          {
+            "stage": "retreat",
+            "status": "COMPLETED",
+            "success": true,
+            "position_error_m": 0.0013017569382143355,
+            "steps_executed": 531,
+            "max_tracking_error_rad": 0.058376633346773676,
+            "stop_reason": null
+          },
+          {
+            "stage": "return_home",
+            "status": "COMPLETED",
+            "success": true,
+            "position_error_m": 0.0011764932229994327,
+            "steps_executed": 681,
+            "max_tracking_error_rad": 0.10440026673896607,
+            "stop_reason": null
+          }
+        ],
+        "contact_events": [],
+        "robot_state_after": {
+          "joint_positions": [
+            0.04778,
+            0.00435,
+            -0.04868,
+            -1.5812,
+            -7e-05,
+            1.57357,
+            -0.78641
+          ],
+          "end_effector_position": [
+            0.55576,
+            -0.00045,
+            0.61742
+          ],
+          "gripper_state": [
+            0.04,
+            0.04
+          ],
+          "simulation_time": 10.276
+        },
+        "warnings": [],
+        "reason": "Placement verified via camera (xy_err=0.77 cm, z_err=0.14 cm)."
+      }
+    }
+  ],
+  "reason": null,
+  "log_path": null
+}

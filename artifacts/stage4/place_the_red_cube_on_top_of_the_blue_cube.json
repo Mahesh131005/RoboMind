@@ -1,0 +1,488 @@
+{
+  "plan_id": "plan_2f363870",
+  "schema_version": "1.0.0",
+  "status": "SUCCESS",
+  "original_instruction": "Place the red cube on top of the blue cube",
+  "selected_objects": [
+    "cube_red"
+  ],
+  "tasks": [
+    {
+      "task_id": "task_01",
+      "subject_object_id": "cube_red",
+      "destination_object_id": "cube_blue",
+      "spatial_relation": "ON",
+      "pick_pose": {
+        "position": {
+          "x": 0.4350286175696755,
+          "y": -0.19610377702760295,
+          "z": 0.025
+        },
+        "orientation_hint": "TOP_DOWN",
+        "reference_frame": "WORLD"
+      },
+      "placement_pose": {
+        "position": {
+          "x": 0.5538284220698132,
+          "y": -0.13523475652699923,
+          "z": 0.07500000000000001
+        },
+        "orientation_hint": "TOP_DOWN",
+        "reference_frame": "WORLD"
+      },
+      "ordered_actions": [
+        {
+          "step_id": "step_001",
+          "primitive": "APPROACH_OBJECT",
+          "object_id": "cube_red",
+          "target_pose": {
+            "position": {
+              "x": 0.4350286175696755,
+              "y": -0.19610377702760295,
+              "z": 0.145
+            },
+            "orientation_hint": "TOP_DOWN",
+            "reference_frame": "WORLD"
+          },
+          "description": "Move end-effector above cube_red with top-down orientation.",
+          "preconditions": [
+            "gripper_open",
+            "cube_red_localized"
+          ],
+          "expected_outcome": "End-effector hovers 0.12 m above cube_red.",
+          "safety_constraints": [
+            "stay_within_workspace_bounds",
+            "avoid_table_collision"
+          ]
+        },
+        {
+          "step_id": "step_002",
+          "primitive": "DESCEND_TO_GRASP",
+          "object_id": "cube_red",
+          "target_pose": {
+            "position": {
+              "x": 0.4350286175696755,
+              "y": -0.19610377702760295,
+              "z": 0.025
+            },
+            "orientation_hint": "TOP_DOWN",
+            "reference_frame": "WORLD"
+          },
+          "description": "Descend vertically to grasp pose for cube_red.",
+          "preconditions": [
+            "above_cube_red",
+            "gripper_open"
+          ],
+          "expected_outcome": "Gripper fingers straddle cube_red.",
+          "safety_constraints": [
+            "vertical_descent_only",
+            "respect_table_clearance"
+          ]
+        },
+        {
+          "step_id": "step_003",
+          "primitive": "CLOSE_GRIPPER",
+          "object_id": "cube_red",
+          "target_pose": null,
+          "description": "Close parallel-jaw gripper to grasp cube_red.",
+          "preconditions": [
+            "at_grasp_pose_cube_red"
+          ],
+          "expected_outcome": "cube_red is securely grasped.",
+          "safety_constraints": [
+            "enforce_gripper_force_limit"
+          ]
+        },
+        {
+          "step_id": "step_004",
+          "primitive": "LIFT_OBJECT",
+          "object_id": "cube_red",
+          "target_pose": {
+            "position": {
+              "x": 0.4350286175696755,
+              "y": -0.19610377702760295,
+              "z": 0.175
+            },
+            "orientation_hint": "TOP_DOWN",
+            "reference_frame": "WORLD"
+          },
+          "description": "Lift cube_red vertically clear of tabletop and neighbors.",
+          "preconditions": [
+            "grasping_cube_red"
+          ],
+          "expected_outcome": "cube_red is held 0.15 m above pick height.",
+          "safety_constraints": [
+            "maintain_grasp",
+            "vertical_ascent"
+          ]
+        },
+        {
+          "step_id": "step_005",
+          "primitive": "MOVE_TO_TARGET",
+          "object_id": "cube_red",
+          "target_pose": {
+            "position": {
+              "x": 0.5538284220698132,
+              "y": -0.13523475652699923,
+              "z": 0.195
+            },
+            "orientation_hint": "TOP_DOWN",
+            "reference_frame": "WORLD"
+          },
+          "description": "Transit cube_red above target destination.",
+          "preconditions": [
+            "holding_cube_red",
+            "lifted_clear"
+          ],
+          "expected_outcome": "cube_red is positioned above target (0.554, -0.135).",
+          "safety_constraints": [
+            "maintain_transit_clearance",
+            "avoid_obstacles"
+          ]
+        },
+        {
+          "step_id": "step_006",
+          "primitive": "DESCEND_TO_PLACE",
+          "object_id": "cube_red",
+          "target_pose": {
+            "position": {
+              "x": 0.5538284220698132,
+              "y": -0.13523475652699923,
+              "z": 0.07700000000000001
+            },
+            "orientation_hint": "TOP_DOWN",
+            "reference_frame": "WORLD"
+          },
+          "description": "Lower cube_red gently onto target placement pose.",
+          "preconditions": [
+            "above_target_for_cube_red",
+            "holding_cube_red"
+          ],
+          "expected_outcome": "cube_red rests at placement height z=0.075 m.",
+          "safety_constraints": [
+            "controlled_descent",
+            "avoid_impact"
+          ]
+        },
+        {
+          "step_id": "step_007",
+          "primitive": "OPEN_GRIPPER",
+          "object_id": "cube_red",
+          "target_pose": null,
+          "description": "Open gripper to release cube_red.",
+          "preconditions": [
+            "at_place_pose_cube_red"
+          ],
+          "expected_outcome": "cube_red is released cleanly.",
+          "safety_constraints": [
+            "zero_lateral_motion_during_release"
+          ]
+        },
+        {
+          "step_id": "step_008",
+          "primitive": "RETREAT",
+          "object_id": "cube_red",
+          "target_pose": {
+            "position": {
+              "x": 0.5538284220698132,
+              "y": -0.13523475652699923,
+              "z": 0.195
+            },
+            "orientation_hint": "TOP_DOWN",
+            "reference_frame": "WORLD"
+          },
+          "description": "Retract end-effector vertically above cube_red.",
+          "preconditions": [
+            "gripper_open",
+            "released_cube_red"
+          ],
+          "expected_outcome": "End-effector is clear of placed object and container walls.",
+          "safety_constraints": [
+            "vertical_retreat_first"
+          ]
+        },
+        {
+          "step_id": "step_009",
+          "primitive": "VERIFY_PLACEMENT",
+          "object_id": "cube_red",
+          "target_pose": {
+            "position": {
+              "x": 0.5538284220698132,
+              "y": -0.13523475652699923,
+              "z": 0.07500000000000001
+            },
+            "orientation_hint": "TOP_DOWN",
+            "reference_frame": "WORLD"
+          },
+          "description": "Verify cube_red settled at expected target pose.",
+          "preconditions": [
+            "retreated_from_cube_red"
+          ],
+          "expected_outcome": "cube_red confirmed near (0.554, -0.135, 0.075).",
+          "safety_constraints": [
+            "observation_only_check"
+          ]
+        }
+      ],
+      "status": "SUCCESS",
+      "warnings": []
+    }
+  ],
+  "ordered_actions": [
+    {
+      "step_id": "step_001",
+      "primitive": "APPROACH_OBJECT",
+      "object_id": "cube_red",
+      "target_pose": {
+        "position": {
+          "x": 0.4350286175696755,
+          "y": -0.19610377702760295,
+          "z": 0.145
+        },
+        "orientation_hint": "TOP_DOWN",
+        "reference_frame": "WORLD"
+      },
+      "description": "Move end-effector above cube_red with top-down orientation.",
+      "preconditions": [
+        "gripper_open",
+        "cube_red_localized"
+      ],
+      "expected_outcome": "End-effector hovers 0.12 m above cube_red.",
+      "safety_constraints": [
+        "stay_within_workspace_bounds",
+        "avoid_table_collision"
+      ]
+    },
+    {
+      "step_id": "step_002",
+      "primitive": "DESCEND_TO_GRASP",
+      "object_id": "cube_red",
+      "target_pose": {
+        "position": {
+          "x": 0.4350286175696755,
+          "y": -0.19610377702760295,
+          "z": 0.025
+        },
+        "orientation_hint": "TOP_DOWN",
+        "reference_frame": "WORLD"
+      },
+      "description": "Descend vertically to grasp pose for cube_red.",
+      "preconditions": [
+        "above_cube_red",
+        "gripper_open"
+      ],
+      "expected_outcome": "Gripper fingers straddle cube_red.",
+      "safety_constraints": [
+        "vertical_descent_only",
+        "respect_table_clearance"
+      ]
+    },
+    {
+      "step_id": "step_003",
+      "primitive": "CLOSE_GRIPPER",
+      "object_id": "cube_red",
+      "target_pose": null,
+      "description": "Close parallel-jaw gripper to grasp cube_red.",
+      "preconditions": [
+        "at_grasp_pose_cube_red"
+      ],
+      "expected_outcome": "cube_red is securely grasped.",
+      "safety_constraints": [
+        "enforce_gripper_force_limit"
+      ]
+    },
+    {
+      "step_id": "step_004",
+      "primitive": "LIFT_OBJECT",
+      "object_id": "cube_red",
+      "target_pose": {
+        "position": {
+          "x": 0.4350286175696755,
+          "y": -0.19610377702760295,
+          "z": 0.175
+        },
+        "orientation_hint": "TOP_DOWN",
+        "reference_frame": "WORLD"
+      },
+      "description": "Lift cube_red vertically clear of tabletop and neighbors.",
+      "preconditions": [
+        "grasping_cube_red"
+      ],
+      "expected_outcome": "cube_red is held 0.15 m above pick height.",
+      "safety_constraints": [
+        "maintain_grasp",
+        "vertical_ascent"
+      ]
+    },
+    {
+      "step_id": "step_005",
+      "primitive": "MOVE_TO_TARGET",
+      "object_id": "cube_red",
+      "target_pose": {
+        "position": {
+          "x": 0.5538284220698132,
+          "y": -0.13523475652699923,
+          "z": 0.195
+        },
+        "orientation_hint": "TOP_DOWN",
+        "reference_frame": "WORLD"
+      },
+      "description": "Transit cube_red above target destination.",
+      "preconditions": [
+        "holding_cube_red",
+        "lifted_clear"
+      ],
+      "expected_outcome": "cube_red is positioned above target (0.554, -0.135).",
+      "safety_constraints": [
+        "maintain_transit_clearance",
+        "avoid_obstacles"
+      ]
+    },
+    {
+      "step_id": "step_006",
+      "primitive": "DESCEND_TO_PLACE",
+      "object_id": "cube_red",
+      "target_pose": {
+        "position": {
+          "x": 0.5538284220698132,
+          "y": -0.13523475652699923,
+          "z": 0.07700000000000001
+        },
+        "orientation_hint": "TOP_DOWN",
+        "reference_frame": "WORLD"
+      },
+      "description": "Lower cube_red gently onto target placement pose.",
+      "preconditions": [
+        "above_target_for_cube_red",
+        "holding_cube_red"
+      ],
+      "expected_outcome": "cube_red rests at placement height z=0.075 m.",
+      "safety_constraints": [
+        "controlled_descent",
+        "avoid_impact"
+      ]
+    },
+    {
+      "step_id": "step_007",
+      "primitive": "OPEN_GRIPPER",
+      "object_id": "cube_red",
+      "target_pose": null,
+      "description": "Open gripper to release cube_red.",
+      "preconditions": [
+        "at_place_pose_cube_red"
+      ],
+      "expected_outcome": "cube_red is released cleanly.",
+      "safety_constraints": [
+        "zero_lateral_motion_during_release"
+      ]
+    },
+    {
+      "step_id": "step_008",
+      "primitive": "RETREAT",
+      "object_id": "cube_red",
+      "target_pose": {
+        "position": {
+          "x": 0.5538284220698132,
+          "y": -0.13523475652699923,
+          "z": 0.195
+        },
+        "orientation_hint": "TOP_DOWN",
+        "reference_frame": "WORLD"
+      },
+      "description": "Retract end-effector vertically above cube_red.",
+      "preconditions": [
+        "gripper_open",
+        "released_cube_red"
+      ],
+      "expected_outcome": "End-effector is clear of placed object and container walls.",
+      "safety_constraints": [
+        "vertical_retreat_first"
+      ]
+    },
+    {
+      "step_id": "step_009",
+      "primitive": "VERIFY_PLACEMENT",
+      "object_id": "cube_red",
+      "target_pose": {
+        "position": {
+          "x": 0.5538284220698132,
+          "y": -0.13523475652699923,
+          "z": 0.07500000000000001
+        },
+        "orientation_hint": "TOP_DOWN",
+        "reference_frame": "WORLD"
+      },
+      "description": "Verify cube_red settled at expected target pose.",
+      "preconditions": [
+        "retreated_from_cube_red"
+      ],
+      "expected_outcome": "cube_red confirmed near (0.554, -0.135, 0.075).",
+      "safety_constraints": [
+        "observation_only_check"
+      ]
+    }
+  ],
+  "total_step_count": 9,
+  "planning_time_ms": 0.2769999991869554,
+  "warnings": [
+    "IK reachability is NOT_YET_VERIFIED in Stage 4 (deferred to Stage 5)."
+  ],
+  "feasibility_checks": [
+    {
+      "check_name": "valid_subject_objects",
+      "passed": true,
+      "severity": "INFO",
+      "message": "All subject objects exist in SceneObservation and are movable."
+    },
+    {
+      "check_name": "non_self_placement",
+      "passed": true,
+      "severity": "INFO",
+      "message": "No subject object targets itself."
+    },
+    {
+      "check_name": "finite_coordinates",
+      "passed": true,
+      "severity": "INFO",
+      "message": "All pick and placement coordinates are finite."
+    },
+    {
+      "check_name": "tabletop_workspace_bounds",
+      "passed": true,
+      "severity": "INFO",
+      "message": "All poses lie within usable tabletop workspace boundaries."
+    },
+    {
+      "check_name": "target_height_valid",
+      "passed": true,
+      "severity": "INFO",
+      "message": "All placement heights clear the tabletop surface."
+    },
+    {
+      "check_name": "collision_free_placement",
+      "passed": true,
+      "severity": "INFO",
+      "message": "Planned placements do not overlap stationary objects or other reserved slots."
+    },
+    {
+      "check_name": "geometric_reach_approx",
+      "passed": true,
+      "severity": "INFO",
+      "message": "Poses fall within conservative radial workspace approximation."
+    },
+    {
+      "check_name": "stacking_support_area",
+      "passed": true,
+      "severity": "INFO",
+      "message": "Stacked placement meets minimum support-surface overlap ratio."
+    },
+    {
+      "check_name": "ik_reachability",
+      "passed": true,
+      "severity": "WARNING",
+      "message": "NOT_YET_VERIFIED: Only geometric workspace bounds were verified in Stage 4; inverse kinematics and collision-free trajectory execution will be checked in Stage 5."
+    }
+  ],
+  "ik_reachability": "NOT_YET_VERIFIED",
+  "execution_note": "Plan generated only. Robot movements have not been executed."
+}

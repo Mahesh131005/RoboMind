@@ -1,0 +1,185 @@
+{
+  "device_used": "cuda",
+  "test_transitions": 1981,
+  "test_episodes": [
+    0,
+    3,
+    19,
+    24,
+    25,
+    37,
+    42
+  ],
+  "one_step_horizon_s": 0.1,
+  "world_model": {
+    "position_mae_m": 0.00026238374994136393,
+    "position_rmse_m": 0.0016929424600675702,
+    "euclidean_position_error_m": 0.0005553736700676382,
+    "velocity_mae_m_s": 0.0023117526434361935,
+    "velocity_rmse_m_s": 0.021016832441091537,
+    "per_cube_position_mae_m": {
+      "cube_red": 0.00014811275468673557,
+      "cube_blue": 0.0003402838483452797,
+      "cube_green": 0.00021613411081489176,
+      "cube_yellow": 0.0003450042859185487
+    },
+    "num_valid_object_steps": 7924
+  },
+  "persistence_baseline": {
+    "position_mae_m": 0.00041410792618989944,
+    "position_rmse_m": 0.003386547788977623,
+    "euclidean_position_error_m": 0.0010640189284458756,
+    "velocity_mae_m_s": 0.004195935092866421,
+    "velocity_rmse_m_s": 0.03561472147703171,
+    "per_cube_position_mae_m": {
+      "cube_red": 1.370603968098294e-05,
+      "cube_blue": 0.0006205813260748982,
+      "cube_green": 0.0004486384568735957,
+      "cube_yellow": 0.0005735057638958097
+    },
+    "num_valid_object_steps": 7924
+  },
+  "constant_velocity_baseline": {
+    "position_mae_m": 0.00010121632658410817,
+    "position_rmse_m": 0.001341132097877562,
+    "euclidean_position_error_m": 0.0002462179400026798,
+    "velocity_mae_m_s": 0.0017724025528877974,
+    "velocity_rmse_m_s": 0.022533753886818886,
+    "per_cube_position_mae_m": {
+      "cube_red": 2.1047444533905946e-05,
+      "cube_blue": 0.0001509118446847424,
+      "cube_green": 7.144672417780384e-05,
+      "cube_yellow": 0.00016145936388056725
+    },
+    "num_valid_object_steps": 7924
+  },
+  "baseline_comparison": {
+    "mae_improvement_vs_persistence_pct": 36.638800335098786,
+    "mae_improvement_vs_constant_velocity_pct": -159.23065852753484,
+    "rmse_improvement_vs_persistence_pct": 50.00978679297897,
+    "rmse_improvement_vs_constant_velocity_pct": -26.23234226865298,
+    "beats_persistence": true,
+    "beats_constant_velocity": false
+  },
+  "subsets": {
+    "moving_transitions": {
+      "count": 668,
+      "world_model_mae_m": 0.0005575125687755644,
+      "persistence_mae_m": 0.0012207607505843043,
+      "constant_velocity_mae_m": 0.00029050634475424886,
+      "improvement_vs_persistence_pct": 54.330726269769336,
+      "improvement_vs_constant_velocity_pct": -91.91063425729548
+    },
+    "contact_transitions": {
+      "count": 783,
+      "world_model_mae_m": 0.00046131538692861795,
+      "persistence_mae_m": 0.0008798352209851146,
+      "constant_velocity_mae_m": 0.00015929299115668982,
+      "improvement_vs_persistence_pct": 47.567979102711696,
+      "improvement_vs_constant_velocity_pct": -189.60181083852044
+    }
+  },
+  "per_action_category": {
+    "APPROACH_OBJECT": {
+      "count": 380,
+      "world_model_mae_m": 0.00028967790422029793,
+      "persistence_mae_m": 0.0003398943808861077,
+      "constant_velocity_mae_m": 0.00019292073557153344,
+      "uncertainty_std_m": 0.00034604512620717287
+    },
+    "CLOSE_GRIPPER": {
+      "count": 48,
+      "world_model_mae_m": 0.0017483445117250085,
+      "persistence_mae_m": 7.70373735576868e-05,
+      "constant_velocity_mae_m": 5.7538931287126616e-05,
+      "uncertainty_std_m": 0.00554596446454525
+    },
+    "DESCEND_TO_GRASP": {
+      "count": 138,
+      "world_model_mae_m": 3.8288719224510714e-05,
+      "persistence_mae_m": 6.971768470975803e-06,
+      "constant_velocity_mae_m": 5.609124855254777e-06,
+      "uncertainty_std_m": 0.00012571825936902314
+    },
+    "DESCEND_TO_PLACE": {
+      "count": 102,
+      "world_model_mae_m": 0.00020602537551894784,
+      "persistence_mae_m": 0.0016147926216945052,
+      "constant_velocity_mae_m": 0.0003288464795332402,
+      "uncertainty_std_m": 0.0005157787236385047
+    },
+    "LIFT_OBJECT": {
+      "count": 103,
+      "world_model_mae_m": 0.00013331641093827784,
+      "persistence_mae_m": 0.0014441522071138024,
+      "constant_velocity_mae_m": 0.0003035230911336839,
+      "uncertainty_std_m": 0.00029851775616407394
+    },
+    "MOVE_TO_TARGET": {
+      "count": 1029,
+      "world_model_mae_m": 0.00026191884535364807,
+      "persistence_mae_m": 0.00035651196958497167,
+      "constant_velocity_mae_m": 5.194831464905292e-05,
+      "uncertainty_std_m": 0.0005604193429462612
+    },
+    "OPEN_GRIPPER": {
+      "count": 53,
+      "world_model_mae_m": 9.577863966114819e-05,
+      "persistence_mae_m": 3.265396298957057e-05,
+      "constant_velocity_mae_m": 3.058424772461876e-05,
+      "uncertainty_std_m": 0.00019012756820302457
+    },
+    "RETREAT": {
+      "count": 128,
+      "world_model_mae_m": 8.721338963368908e-05,
+      "persistence_mae_m": 3.5077817301498726e-05,
+      "constant_velocity_mae_m": 2.955274067062419e-05,
+      "uncertainty_std_m": 0.00017945030413102359
+    }
+  },
+  "multi_step_rollouts": {
+    "0.10s": {
+      "num_rollouts": 200,
+      "steps": 1,
+      "world_model_mae_m": 0.00017741885477789765,
+      "persistence_mae_m": 0.000570707573715481,
+      "constant_velocity_mae_m": 0.00010096778190776,
+      "improvement_vs_persistence_pct": 68.91247585469269,
+      "improvement_vs_constant_velocity_pct": -75.718285006974,
+      "mean_cumulative_uncertainty_std_m": 0.00027310852224673
+    },
+    "0.20s": {
+      "num_rollouts": 181,
+      "steps": 2,
+      "world_model_mae_m": 0.000462016610820869,
+      "persistence_mae_m": 0.0012473152697636896,
+      "constant_velocity_mae_m": 0.00039281254194702174,
+      "improvement_vs_persistence_pct": 62.9591153078403,
+      "improvement_vs_constant_velocity_pct": -17.617581284657856,
+      "mean_cumulative_uncertainty_std_m": 0.00042202259238869255
+    },
+    "0.50s": {
+      "num_rollouts": 139,
+      "steps": 5,
+      "world_model_mae_m": 0.001810856962469934,
+      "persistence_mae_m": 0.003524011386250206,
+      "constant_velocity_mae_m": 0.001959227638364361,
+      "improvement_vs_persistence_pct": 48.61375960544746,
+      "improvement_vs_constant_velocity_pct": 7.572916642718071,
+      "mean_cumulative_uncertainty_std_m": 0.0005950969470633981
+    }
+  },
+  "uncertainty_evaluation": {
+    "overall_mean_pos_std_m": 0.0005593776586465538,
+    "moving_mean_pos_std_m": 0.0009873580420389771,
+    "static_mean_pos_std_m": 0.00034163898089900613,
+    "high_uncertainty_fraction": 0.021958606764260473,
+    "note": "Empirical ensemble disagreement indicator across 3 independently initialized models."
+  },
+  "inference_latency": {
+    "single_step_mean_ms": 2.784974000242073,
+    "single_step_p95_ms": 5.167929998424369,
+    "full_test_batch_ms": 156.88340000633616,
+    "batch_size": 1981
+  }
+}

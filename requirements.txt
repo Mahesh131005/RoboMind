@@ -1,0 +1,5 @@
+# RoboMind AI - Dependencies (Stage 0 + Stage 2)
+mujoco>=3.0.0
+numpy>=1.24.0
+pytest>=8.0.0
+opencv-python==5.1.0.95

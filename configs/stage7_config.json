@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0.0",
+  "checkpoint": {
+    "checkpoint_dir": "artifacts/stage6/checkpoints",
+    "expected_schema_version": "1.0.0",
+    "expected_num_members": 3,
+    "device": "auto"
+  },
+  "candidate_generation": {
+    "max_candidates": 8,
+    "next_to_directions": ["RIGHT", "LEFT", "FRONT", "BEHIND"],
+    "clearance_offset_variants_m": [0.0, 0.02],
+    "max_container_slot_candidates": 4,
+    "max_multi_object_orderings": 4
+  },
+  "prediction": {
+    "step_horizon_s": 0.10,
+    "max_rollout_horizon_s": 0.50,
+    "max_rollout_steps": 5,
+    "high_pos_std_threshold_m": 0.005,
+    "high_vel_std_threshold_m_s": 0.05
+  },
+  "prediction_policy": {
+    "learned_model_min_horizon_s": 0.30,
+    "learned_model_preferred_primitives": ["LIFT_OBJECT", "DESCEND_TO_PLACE"],
+    "baseline_short_horizon_primitives": ["APPROACH_OBJECT", "MOVE_TO_TARGET", "RETREAT", "DESCEND_TO_GRASP", "OPEN_GRIPPER"],
+    "geometry_only_primitives": ["CLOSE_GRIPPER", "VERIFY_PLACEMENT"],
+    "fallback_after_consecutive_high_residuals": 2
+  },
+  "risk_scoring": {
+    "weights": {
+      "w_goal": 0.45,
+      "w_risk": 0.25,
+      "w_uncertainty": 0.15,
+      "w_motion": 0.10,
+      "w_complexity": 0.05
+    },
+    "normalization": {
+      "goal_scale_m": 0.15,
+      "uncertainty_scale_m": 0.005,
+      "motion_scale_m": 1.20,
+      "complexity_scale": 4.0
+    },
+    "reject_collision_risk_threshold": 0.85,
+    "high_uncertainty_reject_threshold_m": 0.025,
+    "collision_proximity_threshold_m": 0.052
+  },
+  "prediction_monitor": {
+    "position_residual_threshold_m": 0.045,
+    "velocity_residual_threshold_m_s": 0.45
+  },
+  "closed_loop_execution": {
+    "reobserve_after_phases": ["PICK", "PLACE"],
+    "max_replan_attempts": 2,
+    "max_recovery_attempts": 3,
+    "enable_model_guidance": true
+  }
+}

@@ -1,0 +1,116 @@
+<mujoco model="robomind_tabletop">
+  <!-- Include the official Google DeepMind Menagerie Franka Panda model unmodified -->
+  <include file="../robots/franka_emika_panda/panda.xml"/>
+
+  <!-- Resolve Panda meshes relative to its upstream asset directory -->
+  <compiler angle="radian" meshdir="../robots/franka_emika_panda/assets" autolimits="true"/>
+
+  <option timestep="0.002" gravity="0 0 -9.81" iterations="50" integrator="implicitfast"/>
+
+  <visual>
+    <headlight diffuse="0.6 0.6 0.6" ambient="0.3 0.3 0.3" specular="0.1 0.1 0.1"/>
+    <rgba haze="0.15 0.22 0.30 1"/>
+    <global azimuth="140" elevation="-28" offwidth="1280" offheight="720"/>
+  </visual>
+
+  <asset>
+    <texture type="skybox" builtin="gradient" rgb1="0.35 0.52 0.72" rgb2="0.08 0.10 0.14"
+      width="512" height="3072"/>
+    <texture type="2d" name="groundplane" builtin="checker" mark="edge"
+      rgb1="0.18 0.20 0.24" rgb2="0.14 0.16 0.19" markrgb="0.40 0.44 0.50"
+      width="300" height="300"/>
+    <texture type="2d" name="table_grid" builtin="checker"
+      rgb1="0.56 0.54 0.50" rgb2="0.52 0.50 0.46"
+      width="256" height="256"/>
+
+    <material name="mat_ground" texture="groundplane" texuniform="true" texrepeat="6 6" reflectance="0.1"/>
+    <material name="mat_table" texture="table_grid" texuniform="true" texrepeat="6 6"
+      specular="0.15" shininess="0.2" reflectance="0.03"/>
+    <material name="mat_table_leg" rgba="0.22 0.24 0.28 1" specular="0.3" shininess="0.4"/>
+    <material name="mat_container" rgba="0.56 0.18 0.72 1" specular="0.2" shininess="0.3"/>
+
+    <material name="mat_cube_red" rgba="0.88 0.16 0.16 1" specular="0.25" shininess="0.3"/>
+    <material name="mat_cube_blue" rgba="0.16 0.42 0.88 1" specular="0.25" shininess="0.3"/>
+    <material name="mat_cube_green" rgba="0.18 0.72 0.28 1" specular="0.25" shininess="0.3"/>
+    <material name="mat_cube_yellow" rgba="0.94 0.78 0.12 1" specular="0.25" shininess="0.3"/>
+  </asset>
+
+  <worldbody>
+    <!-- Scene illumination -->
+    <light name="key_light" pos="0.6 -0.8 2.2" dir="-0.25 0.35 -1.0"
+      diffuse="0.85 0.85 0.82" specular="0.3 0.3 0.3" directional="true" castshadow="true"/>
+    <light name="fill_light" pos="-0.8 0.9 1.8" dir="0.35 -0.4 -1.0"
+      diffuse="0.45 0.48 0.52" specular="0.1 0.1 0.1" directional="true" castshadow="false"/>
+
+    <!-- Overview camera framing full robot arm, table, four cubes, and container -->
+    <camera name="overview" pos="1.70 -1.15 1.12"
+      xyaxes="0.6549 0.7557 0.0000 -0.3152 0.2732 0.9088" fovy="45"/>
+
+    <!-- Floor plane beneath table legs -->
+    <geom name="floor" type="plane" pos="0 0 -0.725" size="0 0 0.05"
+      material="mat_ground" contype="1" conaffinity="1"/>
+
+    <!-- Manipulation table (top surface at z = 0.0) -->
+    <body name="table" pos="0 0 0">
+      <geom name="table_top" type="box" pos="0.40 0.0 -0.025" size="0.65 0.65 0.025"
+        material="mat_table" condim="4" friction="1.0 0.005 0.001"
+        solref="0.005 1" solimp="0.95 0.99 0.001" contype="1" conaffinity="1"/>
+      <geom name="table_leg_fl" type="box" pos="0.98 0.58 -0.3875" size="0.03 0.03 0.3375"
+        material="mat_table_leg" contype="1" conaffinity="1"/>
+      <geom name="table_leg_fr" type="box" pos="0.98 -0.58 -0.3875" size="0.03 0.03 0.3375"
+        material="mat_table_leg" contype="1" conaffinity="1"/>
+      <geom name="table_leg_bl" type="box" pos="-0.18 0.58 -0.3875" size="0.03 0.03 0.3375"
+        material="mat_table_leg" contype="1" conaffinity="1"/>
+      <geom name="table_leg_br" type="box" pos="-0.18 -0.58 -0.3875" size="0.03 0.03 0.3375"
+        material="mat_table_leg" contype="1" conaffinity="1"/>
+    </body>
+
+    <!-- Target container (static collision geometry, 0.20 m x 0.20 m interior) -->
+    <body name="container" pos="0.48 0.28 0.0">
+      <geom name="container_base" type="box" pos="0 0 0.005" size="0.112 0.112 0.005"
+        material="mat_container" condim="4" friction="1.0 0.005 0.001"
+        solref="0.005 1" solimp="0.95 0.99 0.001" contype="1" conaffinity="1"/>
+      <geom name="container_wall_front" type="box" pos="0.106 0 0.0425" size="0.006 0.112 0.0325"
+        material="mat_container" condim="4" friction="0.8 0.005 0.001"
+        solref="0.005 1" solimp="0.95 0.99 0.001" contype="1" conaffinity="1"/>
+      <geom name="container_wall_back" type="box" pos="-0.106 0 0.0425" size="0.006 0.112 0.0325"
+        material="mat_container" condim="4" friction="0.8 0.005 0.001"
+        solref="0.005 1" solimp="0.95 0.99 0.001" contype="1" conaffinity="1"/>
+      <geom name="container_wall_left" type="box" pos="0 0.106 0.0425" size="0.100 0.006 0.0325"
+        material="mat_container" condim="4" friction="0.8 0.005 0.001"
+        solref="0.005 1" solimp="0.95 0.99 0.001" contype="1" conaffinity="1"/>
+      <geom name="container_wall_right" type="box" pos="0 -0.106 0.0425" size="0.100 0.006 0.0325"
+        material="mat_container" condim="4" friction="0.8 0.005 0.001"
+        solref="0.005 1" solimp="0.95 0.99 0.001" contype="1" conaffinity="1"/>
+    </body>
+
+    <!-- Four 5 cm dynamic cubes in the robot's reachable workspace -->
+    <body name="cube_red" pos="0.44 -0.20 0.025">
+      <freejoint name="cube_red_joint"/>
+      <geom name="cube_red_geom" type="box" size="0.025 0.025 0.025" mass="0.08"
+        material="mat_cube_red" condim="4" friction="1.0 0.005 0.001"
+        solref="0.005 1" solimp="0.95 0.99 0.001" contype="1" conaffinity="1"/>
+    </body>
+
+    <body name="cube_blue" pos="0.56 -0.14 0.025">
+      <freejoint name="cube_blue_joint"/>
+      <geom name="cube_blue_geom" type="box" size="0.025 0.025 0.025" mass="0.08"
+        material="mat_cube_blue" condim="4" friction="1.0 0.005 0.001"
+        solref="0.005 1" solimp="0.95 0.99 0.001" contype="1" conaffinity="1"/>
+    </body>
+
+    <body name="cube_green" pos="0.44 0.04 0.025">
+      <freejoint name="cube_green_joint"/>
+      <geom name="cube_green_geom" type="box" size="0.025 0.025 0.025" mass="0.08"
+        material="mat_cube_green" condim="4" friction="1.0 0.005 0.001"
+        solref="0.005 1" solimp="0.95 0.99 0.001" contype="1" conaffinity="1"/>
+    </body>
+
+    <body name="cube_yellow" pos="0.58 0.02 0.025">
+      <freejoint name="cube_yellow_joint"/>
+      <geom name="cube_yellow_geom" type="box" size="0.025 0.025 0.025" mass="0.08"
+        material="mat_cube_yellow" condim="4" friction="1.0 0.005 0.001"
+        solref="0.005 1" solimp="0.95 0.99 0.001" contype="1" conaffinity="1"/>
+    </body>
+  </worldbody>
+</mujoco>

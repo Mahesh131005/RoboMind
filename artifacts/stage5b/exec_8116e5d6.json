@@ -1,0 +1,131 @@
+{
+  "execution_id": "exec_8116e5d6",
+  "plan_id": "plan_39a8267f",
+  "success": true,
+  "status": "SUCCESS",
+  "original_instruction": "Pick up the red cube",
+  "completed_tasks": 1,
+  "total_tasks": 1,
+  "completed_actions": [
+    "step_001",
+    "step_002",
+    "step_003",
+    "step_004"
+  ],
+  "task_results": [
+    {
+      "task_id": "task_01",
+      "result": {
+        "success": true,
+        "status": "SUCCESS",
+        "operation": "PICK",
+        "object_id": "cube_red",
+        "planned_grasp_pos": [
+          0.4350286175696755,
+          -0.19610377702760295,
+          0.128
+        ],
+        "planned_placement_pos": null,
+        "observed_initial_pos": [
+          0.4350286175696755,
+          -0.19610377702760295,
+          0.025
+        ],
+        "observed_lifted_pos": [
+          0.4342916418503493,
+          -0.209146449742032,
+          0.20053225515166975
+        ],
+        "observed_final_pos": [
+          0.4342916418503493,
+          -0.209146449742032,
+          0.20053225515166975
+        ],
+        "placement_error_m": null,
+        "grasp_verified": true,
+        "placement_verified": false,
+        "grasp_duration_s": 0.6687591000081738,
+        "place_duration_s": 0.0,
+        "gripper_opening_width_m": 0.05006341960463891,
+        "ik_results": [
+          {
+            "stage": "approach_1",
+            "success": true,
+            "position_error_m": 0.00011897019013499763,
+            "orientation_error_rad": 4.968344634890283e-05,
+            "iterations": 2
+          },
+          {
+            "stage": "descend_1",
+            "success": true,
+            "position_error_m": 0.0009517141263756174,
+            "orientation_error_rad": 0.0004931478215063717,
+            "iterations": 1
+          },
+          {
+            "stage": "lift_1",
+            "success": true,
+            "position_error_m": 5.424274494984274e-05,
+            "orientation_error_rad": 1.9815959882106575e-05,
+            "iterations": 2
+          }
+        ],
+        "trajectory_results": [
+          {
+            "stage": "approach_1",
+            "status": "COMPLETED",
+            "success": true,
+            "position_error_m": 0.000569534343505961,
+            "steps_executed": 986,
+            "max_tracking_error_rad": 0.1022204399698432,
+            "stop_reason": null
+          },
+          {
+            "stage": "descend_1",
+            "status": "COMPLETED",
+            "success": true,
+            "position_error_m": 0.0016800356523298961,
+            "steps_executed": 531,
+            "max_tracking_error_rad": 0.06815908381279978,
+            "stop_reason": null
+          },
+          {
+            "stage": "lift_1",
+            "status": "COMPLETED",
+            "success": true,
+            "position_error_m": 0.0012627478939307064,
+            "steps_executed": 531,
+            "max_tracking_error_rad": 0.08948797601925321,
+            "stop_reason": null
+          }
+        ],
+        "contact_events": [],
+        "robot_state_after": {
+          "joint_positions": [
+            -0.17681,
+            -0.01988,
+            -0.24679,
+            -2.44576,
+            -0.0152,
+            2.41554,
+            -1.19743
+          ],
+          "end_effector_position": [
+            0.43514,
+            -0.19613,
+            0.30674
+          ],
+          "gripper_state": [
+            0.02503,
+            0.02503
+          ],
+          "simulation_time": 4.57
+        },
+        "warnings": [],
+        "reason": "Object picked and verified lifted."
+      }
+    }
+  ],
+  "reason": null,
+  "log_path": null
+}

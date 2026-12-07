@@ -1,0 +1,119 @@
+{
+  "timestamp": 0.21,
+  "image_width": 640,
+  "image_height": 480,
+  "processing_time_ms": 54.234,
+  "object_count": 5,
+  "objects": [
+    {
+      "object_id": "cube_red",
+      "category": "cube",
+      "color": "RED",
+      "bbox": [
+        276,
+        332,
+        22,
+        25
+      ],
+      "centroid_pixel": [
+        286.69,
+        343.6
+      ],
+      "position_world": [
+        0.43503,
+        -0.1961,
+        0.025
+      ],
+      "mask_area": 412,
+      "detection_score": 0.7424
+    },
+    {
+      "object_id": "cube_blue",
+      "category": "cube",
+      "color": "BLUE",
+      "bbox": [
+        314,
+        341,
+        22,
+        25
+      ],
+      "centroid_pixel": [
+        324.57,
+        352.78
+      ],
+      "position_world": [
+        0.55383,
+        -0.13523,
+        0.025
+      ],
+      "mask_area": 423,
+      "detection_score": 0.7583
+    },
+    {
+      "object_id": "cube_green",
+      "category": "cube",
+      "color": "GREEN",
+      "bbox": [
+        331,
+        306,
+        20,
+        23
+      ],
+      "centroid_pixel": [
+        340.55,
+        317.39
+      ],
+      "position_world": [
+        0.43419,
+        0.04373,
+        0.025
+      ],
+      "mask_area": 358,
+      "detection_score": 0.7119
+    },
+    {
+      "object_id": "cube_yellow",
+      "category": "cube",
+      "color": "YELLOW",
+      "bbox": [
+        355,
+        325,
+        21,
+        25
+      ],
+      "centroid_pixel": [
+        364.93,
+        336.73
+      ],
+      "position_world": [
+        0.57432,
+        0.02353,
+        0.025
+      ],
+      "mask_area": 401,
+      "detection_score": 0.7614
+    },
+    {
+      "object_id": "container",
+      "category": "container",
+      "color": "PURPLE",
+      "bbox": [
+        353,
+        268,
+        87,
+        61
+      ],
+      "centroid_pixel": [
+        395.83,
+        296.9
+      ],
+      "position_world": [
+        0.48421,
+        0.27311,
+        0.0375
+      ],
+      "mask_area": 3423,
+      "detection_score": 0.6979
+    }
+  ]
+}

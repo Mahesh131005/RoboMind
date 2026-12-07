@@ -1,0 +1,37 @@
+# Virtual environment and local Python runtime
+.venv/
+.python/
+venv/
+
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Testing and tooling caches
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Logs and local environment files
+logs/
+*.log
+.env
+.env.*
+MJDATA.TXT
+MJMODEL.TXT
+mjmodel.mjb
+mjmodel.xml
+MUJOCO_LOG.TXT
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

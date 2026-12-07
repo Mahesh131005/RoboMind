@@ -1,0 +1,290 @@
+{
+  "execution_id": "exec_d4d121d3",
+  "plan_id": "plan_8373568d",
+  "success": false,
+  "status": "FAILED",
+  "original_instruction": "Move the blue cube next to the green cube",
+  "completed_tasks": 0,
+  "total_tasks": 1,
+  "completed_actions": [
+    "step_001",
+    "step_002",
+    "step_003",
+    "step_004"
+  ],
+  "task_results": [
+    {
+      "task_id": "task_01",
+      "result": {
+        "success": false,
+        "status": "SAFETY_STOP",
+        "operation": "PICK_AND_PLACE",
+        "object_id": "cube_blue",
+        "planned_grasp_pos": [
+          0.5538284220698132,
+          -0.13523475652699923,
+          0.128
+        ],
+        "planned_placement_pos": [
+          0.49313645136125284,
+          0.1117468766134144,
+          0.025
+        ],
+        "observed_initial_pos": [
+          0.5538284220698132,
+          -0.13523475652699923,
+          0.025
+        ],
+        "observed_lifted_pos": [
+          0.5518965143885671,
+          -0.1470781729880789,
+          0.20028121995470413
+        ],
+        "observed_final_pos": null,
+        "placement_error_m": null,
+        "grasp_verified": true,
+        "placement_verified": false,
+        "grasp_duration_s": 0.5983952999959001,
+        "place_duration_s": 0.5122594999993453,
+        "gripper_opening_width_m": 0.05048142654285596,
+        "ik_results": [
+          {
+            "stage": "approach_1",
+            "success": true,
+            "position_error_m": 7.06821897433168e-05,
+            "orientation_error_rad": 1.230096863727289e-05,
+            "iterations": 2
+          },
+          {
+            "stage": "descend_1",
+            "success": true,
+            "position_error_m": 0.0006745815053594972,
+            "orientation_error_rad": 0.0001632917789177006,
+            "iterations": 1
+          },
+          {
+            "stage": "lift_1",
+            "success": true,
+            "position_error_m": 0.0008604121826025673,
+            "orientation_error_rad": 0.00031486930673884674,
+            "iterations": 1
+          },
+          {
+            "stage": "transit",
+            "success": true,
+            "position_error_m": 0.0009055985305591281,
+            "orientation_error_rad": 0.00015704570943268786,
+            "iterations": 1
+          },
+          {
+            "stage": "descend_to_place",
+            "success": true,
+            "position_error_m": 8.641818749934125e-05,
+            "orientation_error_rad": 8.272249220530555e-06,
+            "iterations": 2
+          }
+        ],
+        "trajectory_results": [
+          {
+            "stage": "approach_1",
+            "status": "COMPLETED",
+            "success": true,
+            "position_error_m": 0.0006482070546208328,
+            "steps_executed": 863,
+            "max_tracking_error_rad": 0.10119234866476523,
+            "stop_reason": null
+          },
+          {
+            "stage": "descend_1",
+            "status": "COMPLETED",
+            "success": true,
+            "position_error_m": 0.0013316765360054858,
+            "steps_executed": 531,
+            "max_tracking_error_rad": 0.05502427446143732,
+            "stop_reason": null
+          },
+          {
+            "stage": "lift_1",
+            "status": "COMPLETED",
+            "success": true,
+            "position_error_m": 0.0017350477059496726,
+            "steps_executed": 531,
+            "max_tracking_error_rad": 0.07209731548597714,
+            "stop_reason": null
+          },
+          {
+            "stage": "transit",
+            "status": "COMPLETED",
+            "success": true,
+            "position_error_m": 0.0012733663817971895,
+            "steps_executed": 781,
+            "max_tracking_error_rad": 0.061867319532076914,
+            "stop_reason": null
+          },
+          {
+            "stage": "descend_to_place",
+            "status": "SAFETY_STOP",
+            "success": false,
+            "position_error_m": 0.006828107604229988,
+            "steps_executed": 452,
+            "max_tracking_error_rad": 0.08867132425681426,
+            "stop_reason": "Held object 'cube_blue' lost finger grasp contact (dropped during transport)."
+          }
+        ],
+        "contact_events": [
+          {
+            "geom1": "table_top",
+            "geom2": "cube_red_geom",
+            "body1": "table",
+            "body2": "cube_red",
+            "dist": -2.2194590866523536e-06,
+            "category": "ALLOWED",
+            "is_unexpected": false
+          },
+          {
+            "geom1": "table_top",
+            "geom2": "cube_red_geom",
+            "body1": "table",
+            "body2": "cube_red",
+            "dist": -2.2194593791658306e-06,
+            "category": "ALLOWED",
+            "is_unexpected": false
+          },
+          {
+            "geom1": "table_top",
+            "geom2": "cube_red_geom",
+            "body1": "table",
+            "body2": "cube_red",
+            "dist": -2.2194593082588197e-06,
+            "category": "ALLOWED",
+            "is_unexpected": false
+          },
+          {
+            "geom1": "table_top",
+            "geom2": "cube_red_geom",
+            "body1": "table",
+            "body2": "cube_red",
+            "dist": -2.2194590157453426e-06,
+            "category": "ALLOWED",
+            "is_unexpected": false
+          },
+          {
+            "geom1": "table_top",
+            "geom2": "cube_blue_geom",
+            "body1": "table",
+            "body2": "cube_blue",
+            "dist": -3.618664123020837e-06,
+            "category": "ALLOWED",
+            "is_unexpected": false
+          },
+          {
+            "geom1": "table_top",
+            "geom2": "cube_blue_geom",
+            "body1": "table",
+            "body2": "cube_blue",
+            "dist": -1.8451976846797086e-06,
+            "category": "ALLOWED",
+            "is_unexpected": false
+          },
+          {
+            "geom1": "table_top",
+            "geom2": "cube_green_geom",
+            "body1": "table",
+            "body2": "cube_green",
+            "dist": -2.219458916887418e-06,
+            "category": "ALLOWED",
+            "is_unexpected": false
+          },
+          {
+            "geom1": "table_top",
+            "geom2": "cube_green_geom",
+            "body1": "table",
+            "body2": "cube_green",
+            "dist": -2.2194589830911234e-06,
+            "category": "ALLOWED",
+            "is_unexpected": false
+          },
+          {
+            "geom1": "table_top",
+            "geom2": "cube_green_geom",
+            "body1": "table",
+            "body2": "cube_green",
+            "dist": -2.219459477968244e-06,
+            "category": "ALLOWED",
+            "is_unexpected": false
+          },
+          {
+            "geom1": "table_top",
+            "geom2": "cube_green_geom",
+            "body1": "table",
+            "body2": "cube_green",
+            "dist": -2.2194594117645386e-06,
+            "category": "ALLOWED",
+            "is_unexpected": false
+          },
+          {
+            "geom1": "table_top",
+            "geom2": "cube_yellow_geom",
+            "body1": "table",
+            "body2": "cube_yellow",
+            "dist": -2.219458866343246e-06,
+            "category": "ALLOWED",
+            "is_unexpected": false
+          },
+          {
+            "geom1": "table_top",
+            "geom2": "cube_yellow_geom",
+            "body1": "table",
+            "body2": "cube_yellow",
+            "dist": -2.2194597556718592e-06,
+            "category": "ALLOWED",
+            "is_unexpected": false
+          },
+          {
+            "geom1": "table_top",
+            "geom2": "cube_yellow_geom",
+            "body1": "table",
+            "body2": "cube_yellow",
+            "dist": -2.219459528734461e-06,
+            "category": "ALLOWED",
+            "is_unexpected": false
+          },
+          {
+            "geom1": "table_top",
+            "geom2": "cube_yellow_geom",
+            "body1": "table",
+            "body2": "cube_yellow",
+            "dist": -2.2194586394058475e-06,
+            "category": "ALLOWED",
+            "is_unexpected": false
+          }
+        ],
+        "robot_state_after": {
+          "joint_positions": [
+            0.15364,
+            0.45114,
+            0.05923,
+            -2.3466,
+            -0.06701,
+            2.78245,
+            -0.5152
+          ],
+          "end_effector_position": [
+            0.49311,
+            0.11169,
+            0.13983
+          ],
+          "gripper_state": [
+            0.02523,
+            0.02525
+          ],
+          "simulation_time": 6.79
+        },
+        "warnings": [],
+        "reason": "Held object 'cube_blue' lost finger grasp contact (dropped during transport)."
+      }
+    }
+  ],
+  "reason": "Task task_01 (cube_blue) failed: Held object 'cube_blue' lost finger grasp contact (dropped during transport).",
+  "log_path": null
+}

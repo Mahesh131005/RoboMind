@@ -1,0 +1,508 @@
+{
+  "schema_version": "1.0.0",
+  "provenance": "Offline supervised physics transitions recorded strictly from MuJoCo rigid-body simulation using Franka Panda actuation, OfflineSimulatorStateReader, and temporary in-memory domain randomization.",
+  "dataset_path": "F:\\Robots\\RoboMind-AI\\artifacts\\stage6\\dataset\\transitions.npz",
+  "total_transitions": 13534,
+  "num_episodes": 50,
+  "contact_transitions": 5637,
+  "horizon_s": 0.1,
+  "steps_per_horizon": 50,
+  "sample_stride_steps": 25,
+  "seed": 202606,
+  "collection_duration_s": 219.27,
+  "action_category_counts": {
+    "APPROACH_OBJECT": 2523,
+    "DESCEND_TO_GRASP": 927,
+    "CLOSE_GRIPPER": 270,
+    "LIFT_OBJECT": 699,
+    "MOVE_TO_TARGET": 7305,
+    "DESCEND_TO_PLACE": 689,
+    "OPEN_GRIPPER": 356,
+    "RETREAT": 765
+  },
+  "episode_category_counts": {
+    "pick_place": 4207,
+    "multi_object": 7266,
+    "push_contact": 1529,
+    "free_and_release": 532
+  },
+  "config": {
+    "seed": 202606,
+    "horizon_s": 0.1,
+    "steps_per_horizon": 50,
+    "sample_stride_steps": 25,
+    "num_pick_place_episodes": 16,
+    "num_multi_object_episodes": 6,
+    "num_push_contact_episodes": 20,
+    "num_free_and_release_episodes": 8,
+    "enable_domain_randomization": true,
+    "mass_scale_range": [
+      0.75,
+      1.375
+    ],
+    "friction_scale_range": [
+      0.75,
+      1.25
+    ]
+  },
+  "episodes": [
+    {
+      "episode_id": 0,
+      "category": "pick_place",
+      "num_transitions": 215,
+      "contact_transitions": 79,
+      "subject": "cube_blue",
+      "success": true,
+      "mass_scale": 1.0,
+      "friction_scale": 1.0
+    },
+    {
+      "episode_id": 1,
+      "category": "pick_place",
+      "num_transitions": 408,
+      "contact_transitions": 186,
+      "subject": "cube_red",
+      "success": true,
+      "mass_scale": 0.961,
+      "friction_scale": 1.151
+    },
+    {
+      "episode_id": 2,
+      "category": "pick_place",
+      "num_transitions": 200,
+      "contact_transitions": 146,
+      "subject": "cube_blue",
+      "success": true,
+      "mass_scale": 1.0,
+      "friction_scale": 1.0
+    },
+    {
+      "episode_id": 3,
+      "category": "pick_place",
+      "num_transitions": 191,
+      "contact_transitions": 75,
+      "subject": "cube_green",
+      "success": true,
+      "mass_scale": 0.784,
+      "friction_scale": 1.034
+    },
+    {
+      "episode_id": 4,
+      "category": "pick_place",
+      "num_transitions": 403,
+      "contact_transitions": 171,
+      "subject": "cube_green",
+      "success": true,
+      "mass_scale": 1.0,
+      "friction_scale": 1.0
+    },
+    {
+      "episode_id": 5,
+      "category": "pick_place",
+      "num_transitions": 188,
+      "contact_transitions": 135,
+      "subject": "cube_yellow",
+      "success": true,
+      "mass_scale": 0.864,
+      "friction_scale": 0.802
+    },
+    {
+      "episode_id": 6,
+      "category": "pick_place",
+      "num_transitions": 126,
+      "contact_transitions": 67,
+      "subject": "cube_green",
+      "success": false,
+      "mass_scale": 1.0,
+      "friction_scale": 1.0
+    },
+    {
+      "episode_id": 7,
+      "category": "pick_place",
+      "num_transitions": 462,
+      "contact_transitions": 219,
+      "subject": "cube_red",
+      "success": true,
+      "mass_scale": 1.25,
+      "friction_scale": 0.82
+    },
+    {
+      "episode_id": 8,
+      "category": "pick_place",
+      "num_transitions": 189,
+      "contact_transitions": 137,
+      "subject": "cube_green",
+      "success": true,
+      "mass_scale": 1.0,
+      "friction_scale": 1.0
+    },
+    {
+      "episode_id": 9,
+      "category": "pick_place",
+      "num_transitions": 214,
+      "contact_transitions": 80,
+      "subject": "cube_red",
+      "success": true,
+      "mass_scale": 0.758,
+      "friction_scale": 0.905
+    },
+    {
+      "episode_id": 10,
+      "category": "pick_place",
+      "num_transitions": 365,
+      "contact_transitions": 150,
+      "subject": "cube_blue",
+      "success": true,
+      "mass_scale": 1.0,
+      "friction_scale": 1.0
+    },
+    {
+      "episode_id": 11,
+      "category": "pick_place",
+      "num_transitions": 208,
+      "contact_transitions": 154,
+      "subject": "cube_yellow",
+      "success": true,
+      "mass_scale": 1.003,
+      "friction_scale": 1.192
+    },
+    {
+      "episode_id": 12,
+      "category": "pick_place",
+      "num_transitions": 199,
+      "contact_transitions": 74,
+      "subject": "cube_yellow",
+      "success": true,
+      "mass_scale": 1.0,
+      "friction_scale": 1.0
+    },
+    {
+      "episode_id": 13,
+      "category": "pick_place",
+      "num_transitions": 430,
+      "contact_transitions": 192,
+      "subject": "cube_red",
+      "success": true,
+      "mass_scale": 0.751,
+      "friction_scale": 1.044
+    },
+    {
+      "episode_id": 14,
+      "category": "pick_place",
+      "num_transitions": 202,
+      "contact_transitions": 135,
+      "subject": "cube_blue",
+      "success": true,
+      "mass_scale": 1.0,
+      "friction_scale": 1.0
+    },
+    {
+      "episode_id": 15,
+      "category": "pick_place",
+      "num_transitions": 207,
+      "contact_transitions": 76,
+      "subject": "cube_blue",
+      "success": true,
+      "mass_scale": 1.284,
+      "friction_scale": 1.238
+    },
+    {
+      "episode_id": 16,
+      "category": "multi_object",
+      "num_transitions": 1194,
+      "contact_transitions": 507,
+      "placed": 3,
+      "mass_scale": 1.0,
+      "friction_scale": 1.0
+    },
+    {
+      "episode_id": 17,
+      "category": "multi_object",
+      "num_transitions": 1232,
+      "contact_transitions": 541,
+      "placed": 3,
+      "mass_scale": 1.318,
+      "friction_scale": 0.788
+    },
+    {
+      "episode_id": 18,
+      "category": "multi_object",
+      "num_transitions": 1167,
+      "contact_transitions": 482,
+      "placed": 3,
+      "mass_scale": 1.0,
+      "friction_scale": 1.0
+    },
+    {
+      "episode_id": 19,
+      "category": "multi_object",
+      "num_transitions": 1228,
+      "contact_transitions": 531,
+      "placed": 3,
+      "mass_scale": 1.02,
+      "friction_scale": 0.784
+    },
+    {
+      "episode_id": 20,
+      "category": "multi_object",
+      "num_transitions": 1243,
+      "contact_transitions": 549,
+      "placed": 3,
+      "mass_scale": 1.0,
+      "friction_scale": 1.0
+    },
+    {
+      "episode_id": 21,
+      "category": "multi_object",
+      "num_transitions": 1202,
+      "contact_transitions": 499,
+      "placed": 3,
+      "mass_scale": 0.848,
+      "friction_scale": 0.957
+    },
+    {
+      "episode_id": 22,
+      "category": "push_contact",
+      "num_transitions": 64,
+      "contact_transitions": 8,
+      "subject": "cube_red",
+      "mass_scale": 1.0,
+      "friction_scale": 1.0
+    },
+    {
+      "episode_id": 23,
+      "category": "push_contact",
+      "num_transitions": 83,
+      "contact_transitions": 11,
+      "subject": "cube_blue",
+      "mass_scale": 1.061,
+      "friction_scale": 0.939
+    },
+    {
+      "episode_id": 24,
+      "category": "push_contact",
+      "num_transitions": 92,
+      "contact_transitions": 31,
+      "subject": "cube_blue",
+      "mass_scale": 1.0,
+      "friction_scale": 1.0
+    },
+    {
+      "episode_id": 25,
+      "category": "push_contact",
+      "num_transitions": 70,
+      "contact_transitions": 18,
+      "subject": "cube_blue",
+      "mass_scale": 1.201,
+      "friction_scale": 1.225
+    },
+    {
+      "episode_id": 26,
+      "category": "push_contact",
+      "num_transitions": 88,
+      "contact_transitions": 25,
+      "subject": "cube_yellow",
+      "mass_scale": 1.0,
+      "friction_scale": 1.0
+    },
+    {
+      "episode_id": 27,
+      "category": "push_contact",
+      "num_transitions": 57,
+      "contact_transitions": 10,
+      "subject": "cube_red",
+      "mass_scale": 1.366,
+      "friction_scale": 1.014
+    },
+    {
+      "episode_id": 28,
+      "category": "push_contact",
+      "num_transitions": 100,
+      "contact_transitions": 24,
+      "subject": "cube_red",
+      "mass_scale": 1.0,
+      "friction_scale": 1.0
+    },
+    {
+      "episode_id": 29,
+      "category": "push_contact",
+      "num_transitions": 59,
+      "contact_transitions": 2,
+      "subject": "cube_blue",
+      "mass_scale": 1.279,
+      "friction_scale": 0.809
+    },
+    {
+      "episode_id": 30,
+      "category": "push_contact",
+      "num_transitions": 90,
+      "contact_transitions": 15,
+      "subject": "cube_blue",
+      "mass_scale": 1.0,
+      "friction_scale": 1.0
+    },
+    {
+      "episode_id": 31,
+      "category": "push_contact",
+      "num_transitions": 61,
+      "contact_transitions": 0,
+      "subject": "cube_red",
+      "mass_scale": 1.225,
+      "friction_scale": 0.932
+    },
+    {
+      "episode_id": 32,
+      "category": "push_contact",
+      "num_transitions": 62,
+      "contact_transitions": 2,
+      "subject": "cube_blue",
+      "mass_scale": 1.0,
+      "friction_scale": 1.0
+    },
+    {
+      "episode_id": 33,
+      "category": "push_contact",
+      "num_transitions": 76,
+      "contact_transitions": 25,
+      "subject": "cube_blue",
+      "mass_scale": 0.775,
+      "friction_scale": 1.233
+    },
+    {
+      "episode_id": 34,
+      "category": "push_contact",
+      "num_transitions": 56,
+      "contact_transitions": 0,
+      "subject": "cube_red",
+      "mass_scale": 1.0,
+      "friction_scale": 1.0
+    },
+    {
+      "episode_id": 35,
+      "category": "push_contact",
+      "num_transitions": 77,
+      "contact_transitions": 1,
+      "subject": "cube_red",
+      "mass_scale": 1.211,
+      "friction_scale": 0.882
+    },
+    {
+      "episode_id": 36,
+      "category": "push_contact",
+      "num_transitions": 59,
+      "contact_transitions": 4,
+      "subject": "cube_blue",
+      "mass_scale": 1.0,
+      "friction_scale": 1.0
+    },
+    {
+      "episode_id": 37,
+      "category": "push_contact",
+      "num_transitions": 113,
+      "contact_transitions": 49,
+      "subject": "cube_blue",
+      "mass_scale": 0.936,
+      "friction_scale": 1.102
+    },
+    {
+      "episode_id": 38,
+      "category": "push_contact",
+      "num_transitions": 83,
+      "contact_transitions": 19,
+      "subject": "cube_red",
+      "mass_scale": 1.0,
+      "friction_scale": 1.0
+    },
+    {
+      "episode_id": 39,
+      "category": "push_contact",
+      "num_transitions": 77,
+      "contact_transitions": 8,
+      "subject": "cube_yellow",
+      "mass_scale": 1.316,
+      "friction_scale": 1.243
+    },
+    {
+      "episode_id": 40,
+      "category": "push_contact",
+      "num_transitions": 89,
+      "contact_transitions": 30,
+      "subject": "cube_blue",
+      "mass_scale": 1.0,
+      "friction_scale": 1.0
+    },
+    {
+      "episode_id": 41,
+      "category": "push_contact",
+      "num_transitions": 73,
+      "contact_transitions": 4,
+      "subject": "cube_yellow",
+      "mass_scale": 1.204,
+      "friction_scale": 0.997
+    },
+    {
+      "episode_id": 42,
+      "category": "free_and_release",
+      "num_transitions": 72,
+      "contact_transitions": 0,
+      "mass_scale": 1.0,
+      "friction_scale": 1.0
+    },
+    {
+      "episode_id": 43,
+      "category": "free_and_release",
+      "num_transitions": 64,
+      "contact_transitions": 9,
+      "mass_scale": 0.956,
+      "friction_scale": 0.774
+    },
+    {
+      "episode_id": 44,
+      "category": "free_and_release",
+      "num_transitions": 56,
+      "contact_transitions": 3,
+      "mass_scale": 1.0,
+      "friction_scale": 1.0
+    },
+    {
+      "episode_id": 45,
+      "category": "free_and_release",
+      "num_transitions": 66,
+      "contact_transitions": 1,
+      "mass_scale": 1.217,
+      "friction_scale": 0.794
+    },
+    {
+      "episode_id": 46,
+      "category": "free_and_release",
+      "num_transitions": 66,
+      "contact_transitions": 66,
+      "mass_scale": 1.0,
+      "friction_scale": 1.0
+    },
+    {
+      "episode_id": 47,
+      "category": "free_and_release",
+      "num_transitions": 80,
+      "contact_transitions": 80,
+      "mass_scale": 0.81,
+      "friction_scale": 1.112
+    },
+    {
+      "episode_id": 48,
+      "category": "free_and_release",
+      "num_transitions": 62,
+      "contact_transitions": 6,
+      "mass_scale": 1.0,
+      "friction_scale": 1.0
+    },
+    {
+      "episode_id": 49,
+      "category": "free_and_release",
+      "num_transitions": 66,
+      "contact_transitions": 1,
+      "mass_scale": 1.132,
+      "friction_scale": 1.226
+    }
+  ]
+}

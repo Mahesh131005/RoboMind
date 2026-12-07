@@ -1,0 +1,179 @@
+/* RoboMind AI — Stage 8 Research Dashboard Dark Theme */
+:root {
+    --rm-bg-primary: #0d1117;
+    --rm-bg-surface: #141b24;
+    --rm-bg-elevated: #1b2432;
+    --rm-border: #283548;
+    --rm-accent-blue: #3b82f6;
+    --rm-accent-purple: #8b5cf6;
+    --rm-accent-cyan: #06b6d4;
+    --rm-success: #22c55e;
+    --rm-warning: #f59e0b;
+    --rm-danger: #ef4444;
+    --rm-text-primary: #f1f5f9;
+    --rm-text-secondary: #94a3b8;
+    --rm-text-muted: #64748b;
+}
+
+.stApp {
+    background: radial-gradient(circle at top right, rgba(139, 92, 246, 0.08), transparent 38%),
+                radial-gradient(circle at top left, rgba(59, 130, 246, 0.08), transparent 34%),
+                var(--rm-bg-primary);
+    color: var(--rm-text-primary);
+    font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+section[data-testid="stSidebar"] {
+    background-color: #101620;
+    border-right: 1px solid var(--rm-border);
+}
+
+.rm-hero {
+    background: linear-gradient(135deg, rgba(20, 27, 36, 0.96), rgba(27, 36, 50, 0.92));
+    border: 1px solid var(--rm-border);
+    border-left: 4px solid var(--rm-accent-blue);
+    border-radius: 10px;
+    padding: 1.1rem 1.4rem;
+    margin-bottom: 1.25rem;
+}
+
+.rm-hero-title {
+    font-size: 1.7rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    margin: 0;
+    color: var(--rm-text-primary);
+}
+
+.rm-hero-subtitle {
+    font-size: 0.92rem;
+    color: var(--rm-text-secondary);
+    margin-top: 0.25rem;
+}
+
+.rm-card {
+    background-color: var(--rm-bg-surface);
+    border: 1px solid var(--rm-border);
+    border-radius: 10px;
+    padding: 0.95rem 1.1rem;
+    margin-bottom: 0.85rem;
+}
+
+.rm-metric-label {
+    font-size: 0.74rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--rm-text-secondary);
+    margin-bottom: 0.25rem;
+}
+
+.rm-metric-value {
+    font-size: 1.45rem;
+    font-weight: 700;
+    color: var(--rm-text-primary);
+    line-height: 1.2;
+}
+
+.rm-metric-delta {
+    font-size: 0.80rem;
+    color: var(--rm-accent-cyan);
+    margin-top: 0.3rem;
+}
+
+.rm-pill {
+    display: inline-block;
+    padding: 0.2rem 0.6rem;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    border: 1px solid var(--rm-border);
+}
+
+.rm-pill-ok {
+    background-color: rgba(34, 197, 94, 0.14);
+    color: #86efac;
+    border-color: rgba(34, 197, 94, 0.45);
+}
+
+.rm-pill-warn {
+    background-color: rgba(245, 158, 11, 0.14);
+    color: #fcd34d;
+    border-color: rgba(245, 158, 11, 0.45);
+}
+
+.rm-pill-err {
+    background-color: rgba(239, 68, 68, 0.14);
+    color: #fca5a5;
+    border-color: rgba(239, 68, 68, 0.45);
+}
+
+.rm-pill-info {
+    background-color: rgba(59, 130, 246, 0.15);
+    color: #93c5fd;
+    border-color: rgba(59, 130, 246, 0.45);
+}
+
+.rm-pill-purple {
+    background-color: rgba(139, 92, 246, 0.16);
+    color: #c4b5fd;
+    border-color: rgba(139, 92, 246, 0.45);
+}
+
+.rm-section-header {
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: var(--rm-text-primary);
+    border-bottom: 1px solid var(--rm-border);
+    padding-bottom: 0.35rem;
+    margin-top: 0.6rem;
+    margin-bottom: 0.85rem;
+}
+
+.rm-pipeline-box {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    align-items: center;
+    padding: 0.75rem 1rem;
+    background-color: var(--rm-bg-elevated);
+    border: 1px solid var(--rm-border);
+    border-radius: 10px;
+}
+
+.rm-pipeline-node {
+    padding: 0.45rem 0.8rem;
+    border-radius: 8px;
+    background: rgba(59, 130, 246, 0.12);
+    border: 1px solid rgba(59, 130, 246, 0.38);
+    font-size: 0.84rem;
+    font-weight: 600;
+    color: var(--rm-text-primary);
+}
+
+.rm-pipeline-arrow {
+    color: var(--rm-accent-purple);
+    font-weight: 700;
+    font-size: 1rem;
+}
+
+.stButton > button {
+    border-radius: 8px;
+    border: 1px solid var(--rm-border);
+    background-color: var(--rm-bg-elevated);
+    color: var(--rm-text-primary);
+    font-weight: 600;
+    transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.stButton > button:hover {
+    border-color: var(--rm-accent-blue);
+    background-color: #243044;
+}
+
+.stButton > button[kind="primary"] {
+    background: linear-gradient(90deg, #2563eb, #7c3aed);
+    border-color: transparent;
+    color: #ffffff;
+}

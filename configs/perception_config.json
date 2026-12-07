@@ -1,0 +1,46 @@
+{
+  "camera": {
+    "camera_name": "overview",
+    "width": 640,
+    "height": 480
+  },
+  "scene": {
+    "table_top_z": 0.0,
+    "cube_size_m": 0.05,
+    "container_height_m": 0.075
+  },
+  "detection": {
+    "min_contour_area": 60,
+    "max_contour_area": 50000,
+    "morph_kernel_size": 5,
+    "morph_open_iterations": 1,
+    "morph_close_iterations": 2,
+    "min_aspect_ratio": 0.25,
+    "max_aspect_ratio": 4.0,
+    "hsv_ranges": {
+      "RED": [
+        [[0, 110, 70], [10, 255, 255]],
+        [[170, 110, 70], [180, 255, 255]]
+      ],
+      "BLUE": [
+        [[100, 110, 60], [130, 255, 255]]
+      ],
+      "GREEN": [
+        [[40, 80, 60], [85, 255, 255]]
+      ],
+      "YELLOW": [
+        [[18, 110, 100], [36, 255, 255]]
+      ],
+      "CONTAINER": [
+        [[132, 70, 50], [165, 255, 255]]
+      ]
+    }
+  },
+  "localization": {
+    "min_valid_depth_m": 0.05,
+    "max_valid_depth_m": 15.0,
+    "top_surface_percentile": 75.0,
+    "min_valid_pixels": 8,
+    "max_expected_xy_error_m": 0.05
+  }
+}

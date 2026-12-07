@@ -1,0 +1,1039 @@
+{
+  "decision_id": "dec_798c0629",
+  "success": true,
+  "status": "SUCCESS",
+  "instruction": "Move the red cube next to the blue cube",
+  "total_duration_s": 1.672,
+  "planning_result": {
+    "status": "SUCCESS",
+    "original_instruction": "Move the red cube next to the blue cube",
+    "planning_time_ms": 97.024,
+    "selected_candidate_id": "cand_03_front",
+    "selected_plan_id": "plan_f48c4bc7",
+    "num_candidates_generated": 4,
+    "ranked_candidates": [
+      {
+        "rank": 1,
+        "candidate_id": "cand_03_front",
+        "label": "Place front of cube_blue",
+        "strategy": "NEXT_TO_FRONT",
+        "rejected": false,
+        "rejection_reason": null,
+        "total_cost": 0.20015,
+        "normalized_components": {
+          "goal_distance": 0.00996,
+          "collision_risk": 0.0,
+          "uncertainty": 0.62747,
+          "motion_cost": 0.89045,
+          "complexity": 0.25
+        },
+        "explanation": "cost=0.2001 (goal=0.01, risk=0.00, unc=0.63, motion=0.89, method=LEARNED_WORLD_MODEL)"
+      },
+      {
+        "rank": 2,
+        "candidate_id": "cand_01_right",
+        "label": "Place right of cube_blue",
+        "strategy": "NEXT_TO_RIGHT",
+        "rejected": false,
+        "rejection_reason": null,
+        "total_cost": 0.21593,
+        "normalized_components": {
+          "goal_distance": 0.00715,
+          "collision_risk": 0.0,
+          "uncertainty": 0.69141,
+          "motion_cost": 0.96504,
+          "complexity": 0.25
+        },
+        "explanation": "cost=0.2159 (goal=0.01, risk=0.00, unc=0.69, motion=0.97, method=LEARNED_WORLD_MODEL)"
+      },
+      {
+        "rank": 3,
+        "candidate_id": "cand_02_left",
+        "label": "Place left of cube_blue",
+        "strategy": "NEXT_TO_LEFT",
+        "rejected": false,
+        "rejection_reason": null,
+        "total_cost": 0.22697,
+        "normalized_components": {
+          "goal_distance": 0.00775,
+          "collision_risk": 0.0,
+          "uncertainty": 0.85147,
+          "motion_cost": 0.83257,
+          "complexity": 0.25
+        },
+        "explanation": "cost=0.2270 (goal=0.01, risk=0.00, unc=0.85, motion=0.83, method=LEARNED_WORLD_MODEL)"
+      },
+      {
+        "rank": 4,
+        "candidate_id": "cand_04_behind",
+        "label": "Place behind of cube_blue",
+        "strategy": "NEXT_TO_BEHIND",
+        "rejected": false,
+        "rejection_reason": null,
+        "total_cost": 0.24404,
+        "normalized_components": {
+          "goal_distance": 0.0155,
+          "collision_risk": 0.0,
+          "uncertainty": 0.87177,
+          "motion_cost": 0.93797,
+          "complexity": 0.25
+        },
+        "explanation": "cost=0.2440 (goal=0.02, risk=0.00, unc=0.87, motion=0.94, method=LEARNED_WORLD_MODEL)"
+      }
+    ],
+    "evaluations": [
+      {
+        "candidate_id": "cand_01_right",
+        "predicted_goal_distance": 0.00107,
+        "predicted_collision_risk": 0.0,
+        "uncertainty_score": 0.00346,
+        "model_disagreement": {
+          "uncertainty_type": "empirical_ensemble_disagreement",
+          "is_calibrated_probability": false,
+          "num_models": 3,
+          "max_position_std_m": 0.00065031269332394,
+          "mean_position_std_m": 0.0002758147893473506,
+          "high_uncertainty_objects": [],
+          "per_object": {
+            "cube_red": {
+              "position_std_m": 0.00065031269332394,
+              "velocity_std_m_s": 0.003834462258964777,
+              "position_var_xyz": [
+                2.616013183853738e-08,
+                8.30772464155416e-08,
+                3.136692612315528e-07
+              ],
+              "high_uncertainty": false
+            },
+            "cube_blue": {
+              "position_std_m": 0.00014469951565843076,
+              "velocity_std_m_s": 0.0002520795969758183,
+              "position_var_xyz": [
+                1.3149755950792041e-08,
+                7.196231610606674e-09,
+                5.919618129013315e-10
+              ],
+              "high_uncertainty": false
+            },
+            "cube_green": {
+              "position_std_m": 0.00017304513312410563,
+              "velocity_std_m_s": 0.0006218831986188889,
+              "position_var_xyz": [
+                8.672960127853457e-09,
+                1.236896185474734e-08,
+                8.902693693357833e-09
+              ],
+              "high_uncertainty": false
+            },
+            "cube_yellow": {
+              "position_std_m": 0.00013520174252334982,
+              "velocity_std_m_s": 0.00048278417671099305,
+              "position_var_xyz": [
+                1.17700791335551e-08,
+                5.327878138672304e-09,
+                1.1815568523587672e-09
+              ],
+              "high_uncertainty": false
+            }
+          },
+          "cumulative_position_std_m": {
+            "cube_red": 0.003457031793939121,
+            "cube_blue": 0.00029517052716267813,
+            "cube_green": 0.000322053262467062,
+            "cube_yellow": 0.00042018044539540375
+          }
+        },
+        "prediction_horizon": 0.5,
+        "feasibility_status": "FEASIBLE",
+        "prediction_method_used": "LEARNED_WORLD_MODEL",
+        "warnings": [],
+        "predicted_final_state": {
+          "predicted_timestamp": 0.58,
+          "prediction_horizon_seconds": 0.1,
+          "predicted_objects": [
+            {
+              "object_id": "cube_red",
+              "position_world": [
+                0.614376,
+                -0.069753,
+                0.051835
+              ],
+              "linear_velocity": [
+                -0.001055,
+                -0.00276,
+                -0.004947
+              ],
+              "visible": true,
+              "object_type": "cube"
+            },
+            {
+              "object_id": "cube_blue",
+              "position_world": [
+                0.555285,
+                -0.136988,
+                0.0249
+              ],
+              "linear_velocity": [
+                -5.8e-05,
+                3.6e-05,
+                -1.1e-05
+              ],
+              "visible": true,
+              "object_type": "cube"
+            },
+            {
+              "object_id": "cube_green",
+              "position_world": [
+                0.43604,
+                0.042205,
+                0.023633
+              ],
+              "linear_velocity": [
+                -0.000337,
+                -0.000147,
+                -8.8e-05
+              ],
+              "visible": true,
+              "object_type": "cube"
+            },
+            {
+              "object_id": "cube_yellow",
+              "position_world": [
+                0.575864,
+                0.022092,
+                0.024176
+              ],
+              "linear_velocity": [
+                -0.000275,
+                -0.000152,
+                -0.000133
+              ],
+              "visible": true,
+              "object_type": "cube"
+            }
+          ],
+          "ensemble_uncertainty": {
+            "uncertainty_type": "empirical_ensemble_disagreement",
+            "is_calibrated_probability": false,
+            "num_models": 3,
+            "max_position_std_m": 0.00065031269332394,
+            "mean_position_std_m": 0.0002758147893473506,
+            "high_uncertainty_objects": [],
+            "per_object": {
+              "cube_red": {
+                "position_std_m": 0.00065031269332394,
+                "velocity_std_m_s": 0.003834462258964777,
+                "position_var_xyz": [
+                  2.616013183853738e-08,
+                  8.30772464155416e-08,
+                  3.136692612315528e-07
+                ],
+                "high_uncertainty": false
+              },
+              "cube_blue": {
+                "position_std_m": 0.00014469951565843076,
+                "velocity_std_m_s": 0.0002520795969758183,
+                "position_var_xyz": [
+                  1.3149755950792041e-08,
+                  7.196231610606674e-09,
+                  5.919618129013315e-10
+                ],
+                "high_uncertainty": false
+              },
+              "cube_green": {
+                "position_std_m": 0.00017304513312410563,
+                "velocity_std_m_s": 0.0006218831986188889,
+                "position_var_xyz": [
+                  8.672960127853457e-09,
+                  1.236896185474734e-08,
+                  8.902693693357833e-09
+                ],
+                "high_uncertainty": false
+              },
+              "cube_yellow": {
+                "position_std_m": 0.00013520174252334982,
+                "velocity_std_m_s": 0.00048278417671099305,
+                "position_var_xyz": [
+                  1.17700791335551e-08,
+                  5.327878138672304e-09,
+                  1.1815568523587672e-09
+                ],
+                "high_uncertainty": false
+              }
+            },
+            "cumulative_position_std_m": {
+              "cube_red": 0.003457031793939121,
+              "cube_blue": 0.00029517052716267813,
+              "cube_green": 0.000322053262467062,
+              "cube_yellow": 0.00042018044539540375
+            }
+          },
+          "warnings": []
+        }
+      },
+      {
+        "candidate_id": "cand_02_left",
+        "predicted_goal_distance": 0.00116,
+        "predicted_collision_risk": 0.0,
+        "uncertainty_score": 0.00426,
+        "model_disagreement": {
+          "uncertainty_type": "empirical_ensemble_disagreement",
+          "is_calibrated_probability": false,
+          "num_models": 3,
+          "max_position_std_m": 0.0008379937498830259,
+          "mean_position_std_m": 0.00029635083046741784,
+          "high_uncertainty_objects": [],
+          "per_object": {
+            "cube_red": {
+              "position_std_m": 0.0008379937498830259,
+              "velocity_std_m_s": 0.004630387760698795,
+              "position_var_xyz": [
+                4.873790260262467e-08,
+                1.949510242127417e-08,
+                6.340005143101735e-07
+              ],
+              "high_uncertainty": false
+            },
+            "cube_blue": {
+              "position_std_m": 9.569484245730564e-05,
+              "velocity_std_m_s": 0.0004339381121098995,
+              "position_var_xyz": [
+                6.36909913698247e-10,
+                4.134590891879952e-09,
+                4.3860026721631584e-09
+              ],
+              "high_uncertainty": false
+            },
+            "cube_green": {
+              "position_std_m": 0.00017032322648447007,
+              "velocity_std_m_s": 0.00032440738868899643,
+              "position_var_xyz": [
+                4.604601144819753e-09,
+                2.1461886490214965e-08,
+                2.9435158754864688e-09
+              ],
+              "high_uncertainty": false
+            },
+            "cube_yellow": {
+              "position_std_m": 8.139155397657305e-05,
+              "velocity_std_m_s": 0.000410991080570966,
+              "position_var_xyz": [
+                2.882708516338539e-09,
+                2.13580575447736e-09,
+                1.606070831883244e-09
+              ],
+              "high_uncertainty": false
+            }
+          },
+          "cumulative_position_std_m": {
+            "cube_red": 0.004257369837461341,
+            "cube_blue": 0.0003374001898066667,
+            "cube_green": 0.0004840098737253806,
+            "cube_yellow": 0.0003785162432425655
+          }
+        },
+        "prediction_horizon": 0.5,
+        "feasibility_status": "FEASIBLE",
+        "prediction_method_used": "LEARNED_WORLD_MODEL",
+        "warnings": [],
+        "predicted_final_state": {
+          "predicted_timestamp": 0.58,
+          "prediction_horizon_seconds": 0.1,
+          "predicted_objects": [
+            {
+              "object_id": "cube_red",
+              "position_world": [
+                0.496539,
+                -0.205857,
+                0.050892
+              ],
+              "linear_velocity": [
+                -0.000949,
+                -0.001852,
+                -0.007106
+              ],
+              "visible": true,
+              "object_type": "cube"
+            },
+            {
+              "object_id": "cube_blue",
+              "position_world": [
+                0.555305,
+                -0.137025,
+                0.024365
+              ],
+              "linear_velocity": [
+                5.4e-05,
+                -9.3e-05,
+                -0.000228
+              ],
+              "visible": true,
+              "object_type": "cube"
+            },
+            {
+              "object_id": "cube_green",
+              "position_world": [
+                0.435549,
+                0.042095,
+                0.023334
+              ],
+              "linear_velocity": [
+                -0.000111,
+                3e-05,
+                -9e-06
+              ],
+              "visible": true,
+              "object_type": "cube"
+            },
+            {
+              "object_id": "cube_yellow",
+              "position_world": [
+                0.57632,
+                0.022047,
+                0.024059
+              ],
+              "linear_velocity": [
+                -0.000132,
+                -8.6e-05,
+                -0.000155
+              ],
+              "visible": true,
+              "object_type": "cube"
+            }
+          ],
+          "ensemble_uncertainty": {
+            "uncertainty_type": "empirical_ensemble_disagreement",
+            "is_calibrated_probability": false,
+            "num_models": 3,
+            "max_position_std_m": 0.0008379937498830259,
+            "mean_position_std_m": 0.00029635083046741784,
+            "high_uncertainty_objects": [],
+            "per_object": {
+              "cube_red": {
+                "position_std_m": 0.0008379937498830259,
+                "velocity_std_m_s": 0.004630387760698795,
+                "position_var_xyz": [
+                  4.873790260262467e-08,
+                  1.949510242127417e-08,
+                  6.340005143101735e-07
+                ],
+                "high_uncertainty": false
+              },
+              "cube_blue": {
+                "position_std_m": 9.569484245730564e-05,
+                "velocity_std_m_s": 0.0004339381121098995,
+                "position_var_xyz": [
+                  6.36909913698247e-10,
+                  4.134590891879952e-09,
+                  4.3860026721631584e-09
+                ],
+                "high_uncertainty": false
+              },
+              "cube_green": {
+                "position_std_m": 0.00017032322648447007,
+                "velocity_std_m_s": 0.00032440738868899643,
+                "position_var_xyz": [
+                  4.604601144819753e-09,
+                  2.1461886490214965e-08,
+                  2.9435158754864688e-09
+                ],
+                "high_uncertainty": false
+              },
+              "cube_yellow": {
+                "position_std_m": 8.139155397657305e-05,
+                "velocity_std_m_s": 0.000410991080570966,
+                "position_var_xyz": [
+                  2.882708516338539e-09,
+                  2.13580575447736e-09,
+                  1.606070831883244e-09
+                ],
+                "high_uncertainty": false
+              }
+            },
+            "cumulative_position_std_m": {
+              "cube_red": 0.004257369837461341,
+              "cube_blue": 0.0003374001898066667,
+              "cube_green": 0.0004840098737253806,
+              "cube_yellow": 0.0003785162432425655
+            }
+          },
+          "warnings": []
+        }
+      },
+      {
+        "candidate_id": "cand_03_front",
+        "predicted_goal_distance": 0.00149,
+        "predicted_collision_risk": 0.0,
+        "uncertainty_score": 0.00314,
+        "model_disagreement": {
+          "uncertainty_type": "empirical_ensemble_disagreement",
+          "is_calibrated_probability": false,
+          "num_models": 3,
+          "max_position_std_m": 0.0011523740831762552,
+          "mean_position_std_m": 0.00034120556665584445,
+          "high_uncertainty_objects": [],
+          "per_object": {
+            "cube_red": {
+              "position_std_m": 0.0011523740831762552,
+              "velocity_std_m_s": 0.007694607134908438,
+              "position_var_xyz": [
+                1.5619991700077662e-07,
+                7.292037906836413e-08,
+                1.0988455869664904e-06
+              ],
+              "high_uncertainty": false
+            },
+            "cube_blue": {
+              "position_std_m": 4.8936224629869685e-05,
+              "velocity_std_m_s": 0.0003086405631620437,
+              "position_var_xyz": [
+                9.853761036293651e-12,
+                2.1445603071157393e-09,
+                2.403398868811024e-10
+              ],
+              "high_uncertainty": false
+            },
+            "cube_green": {
+              "position_std_m": 8.8987268100027e-05,
+              "velocity_std_m_s": 0.00030935261747799814,
+              "position_var_xyz": [
+                1.6280927717104987e-09,
+                3.0557458785551717e-09,
+                3.2348950185223657e-09
+              ],
+              "high_uncertainty": false
+            },
+            "cube_yellow": {
+              "position_std_m": 7.452462887158617e-05,
+              "velocity_std_m_s": 0.00027276796754449606,
+              "position_var_xyz": [
+                2.3885177169447047e-10,
+                4.505890771611121e-09,
+                8.091778913588143e-10
+              ],
+              "high_uncertainty": false
+            }
+          },
+          "cumulative_position_std_m": {
+            "cube_red": 0.003137358983390414,
+            "cube_blue": 0.0006190689515958696,
+            "cube_green": 0.00037722738632393806,
+            "cube_yellow": 0.0005667049646591767
+          }
+        },
+        "prediction_horizon": 0.5,
+        "feasibility_status": "FEASIBLE",
+        "prediction_method_used": "LEARNED_WORLD_MODEL",
+        "warnings": [],
+        "predicted_final_state": {
+          "predicted_timestamp": 0.58,
+          "prediction_horizon_seconds": 0.1,
+          "predicted_objects": [
+            {
+              "object_id": "cube_red",
+              "position_world": [
+                0.486819,
+                -0.079403,
+                0.037785
+              ],
+              "linear_velocity": [
+                -0.002761,
+                -0.002888,
+                -0.016203
+              ],
+              "visible": true,
+              "object_type": "cube"
+            },
+            {
+              "object_id": "cube_blue",
+              "position_world": [
+                0.554948,
+                -0.137253,
+                0.02402
+              ],
+              "linear_velocity": [
+                5.2e-05,
+                3.9e-05,
+                -0.000161
+              ],
+              "visible": true,
+              "object_type": "cube"
+            },
+            {
+              "object_id": "cube_green",
+              "position_world": [
+                0.435822,
+                0.042266,
+                0.023204
+              ],
+              "linear_velocity": [
+                -0.000178,
+                -0.000109,
+                -0.000203
+              ],
+              "visible": true,
+              "object_type": "cube"
+            },
+            {
+              "object_id": "cube_yellow",
+              "position_world": [
+                0.575597,
+                0.021831,
+                0.023085
+              ],
+              "linear_velocity": [
+                -9.2e-05,
+                -0.00014,
+                -0.000222
+              ],
+              "visible": true,
+              "object_type": "cube"
+            }
+          ],
+          "ensemble_uncertainty": {
+            "uncertainty_type": "empirical_ensemble_disagreement",
+            "is_calibrated_probability": false,
+            "num_models": 3,
+            "max_position_std_m": 0.0011523740831762552,
+            "mean_position_std_m": 0.00034120556665584445,
+            "high_uncertainty_objects": [],
+            "per_object": {
+              "cube_red": {
+                "position_std_m": 0.0011523740831762552,
+                "velocity_std_m_s": 0.007694607134908438,
+                "position_var_xyz": [
+                  1.5619991700077662e-07,
+                  7.292037906836413e-08,
+                  1.0988455869664904e-06
+                ],
+                "high_uncertainty": false
+              },
+              "cube_blue": {
+                "position_std_m": 4.8936224629869685e-05,
+                "velocity_std_m_s": 0.0003086405631620437,
+                "position_var_xyz": [
+                  9.853761036293651e-12,
+                  2.1445603071157393e-09,
+                  2.403398868811024e-10
+                ],
+                "high_uncertainty": false
+              },
+              "cube_green": {
+                "position_std_m": 8.8987268100027e-05,
+                "velocity_std_m_s": 0.00030935261747799814,
+                "position_var_xyz": [
+                  1.6280927717104987e-09,
+                  3.0557458785551717e-09,
+                  3.2348950185223657e-09
+                ],
+                "high_uncertainty": false
+              },
+              "cube_yellow": {
+                "position_std_m": 7.452462887158617e-05,
+                "velocity_std_m_s": 0.00027276796754449606,
+                "position_var_xyz": [
+                  2.3885177169447047e-10,
+                  4.505890771611121e-09,
+                  8.091778913588143e-10
+                ],
+                "high_uncertainty": false
+              }
+            },
+            "cumulative_position_std_m": {
+              "cube_red": 0.003137358983390414,
+              "cube_blue": 0.0006190689515958696,
+              "cube_green": 0.00037722738632393806,
+              "cube_yellow": 0.0005667049646591767
+            }
+          },
+          "warnings": []
+        }
+      },
+      {
+        "candidate_id": "cand_04_behind",
+        "predicted_goal_distance": 0.00232,
+        "predicted_collision_risk": 0.0,
+        "uncertainty_score": 0.00436,
+        "model_disagreement": {
+          "uncertainty_type": "empirical_ensemble_disagreement",
+          "is_calibrated_probability": false,
+          "num_models": 3,
+          "max_position_std_m": 0.000999242882244289,
+          "mean_position_std_m": 0.0003798681136686355,
+          "high_uncertainty_objects": [],
+          "per_object": {
+            "cube_red": {
+              "position_std_m": 0.000999242882244289,
+              "velocity_std_m_s": 0.004408841021358967,
+              "position_var_xyz": [
+                1.4510037260606623e-07,
+                8.192180445121267e-08,
+                7.714640446465637e-07
+              ],
+              "high_uncertainty": false
+            },
+            "cube_blue": {
+              "position_std_m": 0.0001936310582095757,
+              "velocity_std_m_s": 0.0006278061191551387,
+              "position_var_xyz": [
+                1.2638259327957257e-08,
+                7.966352022492629e-09,
+                1.6888376919155235e-08
+              ],
+              "high_uncertainty": false
+            },
+            "cube_green": {
+              "position_std_m": 0.0001546244602650404,
+              "velocity_std_m_s": 0.00044300995068624616,
+              "position_var_xyz": [
+                9.596257122268526e-09,
+                4.240747752959351e-09,
+                1.0071722122972915e-08
+              ],
+              "high_uncertainty": false
+            },
+            "cube_yellow": {
+              "position_std_m": 0.00017197408305946738,
+              "velocity_std_m_s": 0.0008200372103601694,
+              "position_var_xyz": [
+                1.8740260898653105e-08,
+                7.596191231584726e-09,
+                3.2386340276246983e-09
+              ],
+              "high_uncertainty": false
+            }
+          },
+          "cumulative_position_std_m": {
+            "cube_red": 0.004358874037572259,
+            "cube_blue": 0.0003073189707048327,
+            "cube_green": 0.000424619513048804,
+            "cube_yellow": 0.0004976989021704447
+          }
+        },
+        "prediction_horizon": 0.5,
+        "feasibility_status": "FEASIBLE",
+        "prediction_method_used": "LEARNED_WORLD_MODEL",
+        "warnings": [],
+        "predicted_final_state": {
+          "predicted_timestamp": 0.58,
+          "prediction_horizon_seconds": 0.1,
+          "predicted_objects": [
+            {
+              "object_id": "cube_red",
+              "position_world": [
+                0.623443,
+                -0.19805,
+                0.060739
+              ],
+              "linear_velocity": [
+                -7.6e-05,
+                -0.001928,
+                -0.003757
+              ],
+              "visible": true,
+              "object_type": "cube"
+            },
+            {
+              "object_id": "cube_blue",
+              "position_world": [
+                0.55545,
+                -0.136947,
+                0.024716
+              ],
+              "linear_velocity": [
+                -4.5e-05,
+                -0.000144,
+                -0.000265
+              ],
+              "visible": true,
+              "object_type": "cube"
+            },
+            {
+              "object_id": "cube_green",
+              "position_world": [
+                0.436008,
+                0.042104,
+                0.0241
+              ],
+              "linear_velocity": [
+                -0.00022,
+                6e-06,
+                4.7e-05
+              ],
+              "visible": true,
+              "object_type": "cube"
+            },
+            {
+              "object_id": "cube_yellow",
+              "position_world": [
+                0.576132,
+                0.022189,
+                0.02433
+              ],
+              "linear_velocity": [
+                -2.3e-05,
+                -0.000326,
+                -0.000128
+              ],
+              "visible": true,
+              "object_type": "cube"
+            }
+          ],
+          "ensemble_uncertainty": {
+            "uncertainty_type": "empirical_ensemble_disagreement",
+            "is_calibrated_probability": false,
+            "num_models": 3,
+            "max_position_std_m": 0.000999242882244289,
+            "mean_position_std_m": 0.0003798681136686355,
+            "high_uncertainty_objects": [],
+            "per_object": {
+              "cube_red": {
+                "position_std_m": 0.000999242882244289,
+                "velocity_std_m_s": 0.004408841021358967,
+                "position_var_xyz": [
+                  1.4510037260606623e-07,
+                  8.192180445121267e-08,
+                  7.714640446465637e-07
+                ],
+                "high_uncertainty": false
+              },
+              "cube_blue": {
+                "position_std_m": 0.0001936310582095757,
+                "velocity_std_m_s": 0.0006278061191551387,
+                "position_var_xyz": [
+                  1.2638259327957257e-08,
+                  7.966352022492629e-09,
+                  1.6888376919155235e-08
+                ],
+                "high_uncertainty": false
+              },
+              "cube_green": {
+                "position_std_m": 0.0001546244602650404,
+                "velocity_std_m_s": 0.00044300995068624616,
+                "position_var_xyz": [
+                  9.596257122268526e-09,
+                  4.240747752959351e-09,
+                  1.0071722122972915e-08
+                ],
+                "high_uncertainty": false
+              },
+              "cube_yellow": {
+                "position_std_m": 0.00017197408305946738,
+                "velocity_std_m_s": 0.0008200372103601694,
+                "position_var_xyz": [
+                  1.8740260898653105e-08,
+                  7.596191231584726e-09,
+                  3.2386340276246983e-09
+                ],
+                "high_uncertainty": false
+              }
+            },
+            "cumulative_position_std_m": {
+              "cube_red": 0.004358874037572259,
+              "cube_blue": 0.0003073189707048327,
+              "cube_green": 0.000424619513048804,
+              "cube_yellow": 0.0004976989021704447
+            }
+          },
+          "warnings": []
+        }
+      }
+    ],
+    "reason": "Selected cand_03_front (cost=0.2001 (goal=0.01, risk=0.00, unc=0.63, motion=0.89, method=LEARNED_WORLD_MODEL)).",
+    "warnings": []
+  },
+  "execution_result": {
+    "success": true,
+    "status": "SUCCESS",
+    "completed_tasks": 1,
+    "total_tasks": 1,
+    "recovery_attempts": 0,
+    "model_fallback_triggered": false,
+    "phase_traces": [
+      {
+        "task_id": "task_01",
+        "phase": "PICK",
+        "object_id": "cube_red",
+        "success": true,
+        "status": "SUCCESS",
+        "reason": "Object picked and verified lifted.",
+        "residual_record": null
+      },
+      {
+        "task_id": "task_01",
+        "phase": "PLACE",
+        "object_id": "cube_red",
+        "success": true,
+        "status": "SUCCESS",
+        "reason": "Placement verified via camera (xy_err=0.98 cm, z_err=0.00 cm).",
+        "residual_record": {
+          "phase": "PLACE",
+          "action_category": "DESCEND_TO_PLACE",
+          "subject_object_id": "cube_red",
+          "max_position_residual_m": 0.00985,
+          "subject_position_residual_m": 0.00985,
+          "subject_velocity_residual_m_s": 0.01669,
+          "observed_displacement_m": 0.13132,
+          "ensemble_disagreement_m": 0.00115,
+          "per_object_position_residuals_m": {
+            "cube_red": 0.00985,
+            "cube_blue": 0.00106,
+            "cube_green": 0.00181,
+            "cube_yellow": 0.00197
+          },
+          "is_inaccurate": false,
+          "replan_recommended": false,
+          "fallback_to_geometric": false,
+          "note": "Observed state matches prediction within 0.98 cm."
+        }
+      }
+    ],
+    "task_results": [
+      {
+        "task_id": "task_01",
+        "result": {
+          "success": true,
+          "status": "SUCCESS",
+          "operation": "PLACE",
+          "object_id": "cube_red",
+          "planned_grasp_pos": null,
+          "planned_placement_pos": [
+            0.486862469391551,
+            -0.07790843183014505,
+            0.025
+          ],
+          "observed_initial_pos": null,
+          "observed_lifted_pos": null,
+          "observed_final_pos": [
+            0.47838491232821423,
+            -0.07289715232537852,
+            0.025
+          ],
+          "placement_error_m": 0.009847938669438588,
+          "grasp_verified": true,
+          "placement_verified": true,
+          "grasp_duration_s": 0.0,
+          "place_duration_s": 0.9327788999999029,
+          "gripper_opening_width_m": 0.08000000011897823,
+          "ik_results": [
+            {
+              "stage": "transit",
+              "success": true,
+              "position_error_m": 0.0005364601230171284,
+              "orientation_error_rad": 0.00023668682511007605,
+              "iterations": 1
+            },
+            {
+              "stage": "descend_to_place",
+              "success": true,
+              "position_error_m": 8.843768842253548e-05,
+              "orientation_error_rad": 1.284963618875185e-05,
+              "iterations": 2
+            },
+            {
+              "stage": "retreat",
+              "success": true,
+              "position_error_m": 0.0006907562088402495,
+              "orientation_error_rad": 0.0003230347667492517,
+              "iterations": 1
+            },
+            {
+              "stage": "return_home",
+              "success": true,
+              "position_error_m": 0.0003662473562257064,
+              "orientation_error_rad": 7.052922022819613e-05,
+              "iterations": 2
+            }
+          ],
+          "trajectory_results": [
+            {
+              "stage": "transit",
+              "status": "COMPLETED",
+              "success": true,
+              "position_error_m": 0.0007593934181051264,
+              "steps_executed": 781,
+              "max_tracking_error_rad": 0.03320630321083873,
+              "stop_reason": null
+            },
+            {
+              "stage": "descend_to_place",
+              "status": "COMPLETED",
+              "success": true,
+              "position_error_m": 0.0012275992352708115,
+              "steps_executed": 531,
+              "max_tracking_error_rad": 0.08821604556654883,
+              "stop_reason": null
+            },
+            {
+              "stage": "retreat",
+              "status": "COMPLETED",
+              "success": true,
+              "position_error_m": 0.001451105145605607,
+              "steps_executed": 531,
+              "max_tracking_error_rad": 0.06702399534511799,
+              "stop_reason": null
+            },
+            {
+              "stage": "return_home",
+              "status": "COMPLETED",
+              "success": true,
+              "position_error_m": 0.0008711627003144623,
+              "steps_executed": 879,
+              "max_tracking_error_rad": 0.10240465654434816,
+              "stop_reason": null
+            }
+          ],
+          "contact_events": [],
+          "robot_state_after": {
+            "joint_positions": [
+              0.038,
+              0.0016,
+              -0.03826,
+              -1.57866,
+              -0.00012,
+              1.57298,
+              -0.78562
+            ],
+            "end_effector_position": [
+              0.55499,
+              -0.00014,
+              0.6201
+            ],
+            "gripper_state": [
+              0.04,
+              0.04
+            ],
+            "simulation_time": 10.702
+          },
+          "warnings": [],
+          "reason": "Placement verified via camera (xy_err=0.98 cm, z_err=0.00 cm)."
+        }
+      }
+    ],
+    "residual_records": [
+      {
+        "phase": "PLACE",
+        "action_category": "DESCEND_TO_PLACE",
+        "subject_object_id": "cube_red",
+        "max_position_residual_m": 0.00985,
+        "subject_position_residual_m": 0.00985,
+        "subject_velocity_residual_m_s": 0.01669,
+        "observed_displacement_m": 0.13132,
+        "ensemble_disagreement_m": 0.00115,
+        "per_object_position_residuals_m": {
+          "cube_red": 0.00985,
+          "cube_blue": 0.00106,
+          "cube_green": 0.00181,
+          "cube_yellow": 0.00197
+        },
+        "is_inaccurate": false,
+        "replan_recommended": false,
+        "fallback_to_geometric": false,
+        "note": "Observed state matches prediction within 0.98 cm."
+      }
+    ],
+    "recovery_records": [],
+    "reason": null
+  },
+  "log_path": null
+}

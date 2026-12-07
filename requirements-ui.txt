@@ -1,0 +1,8 @@
+# RoboMind AI - Stage 8 Local Research Dashboard Dependencies
+# Install after core requirements.txt (and optional requirements-ml.txt):
+#   .\.venv\Scripts\pip install -r requirements-ui.txt
+streamlit>=1.40.0
+plotly>=5.24.0
+matplotlib>=3.9.0
+pandas>=2.2.0
+pillow>=10.0.0

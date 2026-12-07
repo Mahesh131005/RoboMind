@@ -1,0 +1,418 @@
+{
+  "execution_id": "exec_102b63ce",
+  "plan_id": "plan_fd8884cf",
+  "success": false,
+  "status": "PARTIAL",
+  "original_instruction": "Put all cubes inside the container",
+  "completed_tasks": 1,
+  "total_tasks": 4,
+  "completed_actions": [
+    "step_001",
+    "step_002",
+    "step_003",
+    "step_004",
+    "step_005",
+    "step_006",
+    "step_007",
+    "step_008",
+    "step_009"
+  ],
+  "task_results": [
+    {
+      "task_id": "task_01",
+      "result": {
+        "success": true,
+        "status": "SUCCESS",
+        "operation": "PICK_AND_PLACE",
+        "object_id": "cube_yellow",
+        "planned_grasp_pos": [
+          0.5743152207790108,
+          0.023527267121792983,
+          0.128
+        ],
+        "planned_placement_pos": [
+          0.4392107992195681,
+          0.22810910849942162,
+          0.035
+        ],
+        "observed_initial_pos": [
+          0.5743152207790108,
+          0.023527267121792983,
+          0.025
+        ],
+        "observed_lifted_pos": [
+          0.5707811110611611,
+          0.012720421827627448,
+          0.20124219269499508
+        ],
+        "observed_final_pos": [
+          0.4240895008953698,
+          0.2241838243319485,
+          0.025
+        ],
+        "placement_error_m": 0.01854889535268391,
+        "grasp_verified": true,
+        "placement_verified": true,
+        "grasp_duration_s": 0.6917287000105716,
+        "place_duration_s": 0.7301438000140479,
+        "gripper_opening_width_m": 0.06526716689293152,
+        "ik_results": [
+          {
+            "stage": "approach_1",
+            "success": true,
+            "position_error_m": 6.156903116462427e-05,
+            "orientation_error_rad": 4.595340996127323e-06,
+            "iterations": 2
+          },
+          {
+            "stage": "descend_1",
+            "success": true,
+            "position_error_m": 0.0006634872437920787,
+            "orientation_error_rad": 9.847545495029375e-05,
+            "iterations": 1
+          },
+          {
+            "stage": "lift_1",
+            "success": true,
+            "position_error_m": 0.0008442247981540831,
+            "orientation_error_rad": 0.00019734685348849067,
+            "iterations": 1
+          },
+          {
+            "stage": "transit",
+            "success": true,
+            "position_error_m": 0.0008719218732953626,
+            "orientation_error_rad": 0.0003335316822125607,
+            "iterations": 1
+          },
+          {
+            "stage": "descend_to_place",
+            "success": true,
+            "position_error_m": 0.00010558523417093643,
+            "orientation_error_rad": 2.3662866166396956e-05,
+            "iterations": 2
+          },
+          {
+            "stage": "retreat",
+            "success": true,
+            "position_error_m": 0.0007805070971030406,
+            "orientation_error_rad": 0.000591301781628034,
+            "iterations": 1
+          }
+        ],
+        "trajectory_results": [
+          {
+            "stage": "approach_1",
+            "status": "COMPLETED",
+            "success": true,
+            "position_error_m": 0.0006705314876226048,
+            "steps_executed": 834,
+            "max_tracking_error_rad": 0.10281991218784214,
+            "stop_reason": null
+          },
+          {
+            "stage": "descend_1",
+            "status": "COMPLETED",
+            "success": true,
+            "position_error_m": 0.0013173171014139724,
+            "steps_executed": 531,
+            "max_tracking_error_rad": 0.054520942667681926,
+            "stop_reason": null
+          },
+          {
+            "stage": "lift_1",
+            "status": "COMPLETED",
+            "success": true,
+            "position_error_m": 0.0017095016502649673,
+            "steps_executed": 531,
+            "max_tracking_error_rad": 0.07137722141269492,
+            "stop_reason": null
+          },
+          {
+            "stage": "transit",
+            "status": "COMPLETED",
+            "success": true,
+            "position_error_m": 0.0012579265380990407,
+            "steps_executed": 781,
+            "max_tracking_error_rad": 0.054014166647162076,
+            "stop_reason": null
+          },
+          {
+            "stage": "descend_to_place",
+            "status": "COMPLETED",
+            "success": true,
+            "position_error_m": 0.0013677885885826067,
+            "steps_executed": 531,
+            "max_tracking_error_rad": 0.09050876489487303,
+            "stop_reason": null
+          },
+          {
+            "stage": "retreat",
+            "status": "SAFETY_STOP",
+            "success": false,
+            "position_error_m": 0.14353196531239443,
+            "steps_executed": 1,
+            "max_tracking_error_rad": 6.996731189978789e-07,
+            "stop_reason": "Unexpected ROBOT_ENV collision between container (container_wall_back) and right_finger (geom_76) (dist=-0.00002 m)."
+          }
+        ],
+        "contact_events": [],
+        "robot_state_after": {
+          "joint_positions": [
+            0.30595,
+            0.42528,
+            0.1478,
+            -2.38481,
+            -0.16244,
+            2.79012,
+            -0.19117
+          ],
+          "end_effector_position": [
+            0.43924,
+            0.22808,
+            0.14447
+          ],
+          "gripper_state": [
+            0.03264,
+            0.03263
+          ],
+          "simulation_time": 7.992
+        },
+        "warnings": [],
+        "reason": "Placement verified via camera (xy_err=1.56 cm, z_err=1.00 cm)."
+      }
+    },
+    {
+      "task_id": "task_02",
+      "result": {
+        "success": false,
+        "status": "SAFETY_STOP",
+        "operation": "PICK_AND_PLACE",
+        "object_id": "cube_green",
+        "planned_grasp_pos": [
+          0.4341947587922963,
+          0.04373307744657906,
+          0.128
+        ],
+        "planned_placement_pos": [
+          0.5292107992195682,
+          0.22810910849942162,
+          0.035
+        ],
+        "observed_initial_pos": [
+          0.4341947587922963,
+          0.04373307744657906,
+          0.025
+        ],
+        "observed_lifted_pos": null,
+        "observed_final_pos": null,
+        "placement_error_m": null,
+        "grasp_verified": false,
+        "placement_verified": false,
+        "grasp_duration_s": 0.039774299992132,
+        "place_duration_s": 0.0,
+        "gripper_opening_width_m": 0.06544437374864837,
+        "ik_results": [
+          {
+            "stage": "approach_1",
+            "success": true,
+            "position_error_m": 5.354921368443764e-05,
+            "orientation_error_rad": 1.7615160216917963e-05,
+            "iterations": 2
+          }
+        ],
+        "trajectory_results": [
+          {
+            "stage": "approach_1",
+            "status": "SAFETY_STOP",
+            "success": false,
+            "position_error_m": 0.21652263686226583,
+            "steps_executed": 1,
+            "max_tracking_error_rad": 6.132506809031213e-07,
+            "stop_reason": "Unexpected ROBOT_ENV collision between container (container_wall_back) and right_finger (geom_76) (dist=-0.00002 m)."
+          }
+        ],
+        "contact_events": [
+          {
+            "geom1": "container_wall_back",
+            "geom2": "geom_76",
+            "body1": "container",
+            "body2": "right_finger",
+            "dist": -1.8900400942547922e-05,
+            "category": "ROBOT_ENV",
+            "is_unexpected": true
+          },
+          {
+            "geom1": "table_top",
+            "geom2": "cube_red_geom",
+            "body1": "table",
+            "body2": "cube_red",
+            "dist": -2.219459076420098e-06,
+            "category": "ALLOWED",
+            "is_unexpected": false
+          },
+          {
+            "geom1": "table_top",
+            "geom2": "cube_red_geom",
+            "body1": "table",
+            "body2": "cube_red",
+            "dist": -2.219459395950291e-06,
+            "category": "ALLOWED",
+            "is_unexpected": false
+          },
+          {
+            "geom1": "table_top",
+            "geom2": "cube_red_geom",
+            "body1": "table",
+            "body2": "cube_red",
+            "dist": -2.219459318421686e-06,
+            "category": "ALLOWED",
+            "is_unexpected": false
+          },
+          {
+            "geom1": "table_top",
+            "geom2": "cube_red_geom",
+            "body1": "table",
+            "body2": "cube_red",
+            "dist": -2.2194589988914935e-06,
+            "category": "ALLOWED",
+            "is_unexpected": false
+          },
+          {
+            "geom1": "table_top",
+            "geom2": "cube_blue_geom",
+            "body1": "table",
+            "body2": "cube_blue",
+            "dist": -2.219459444996455e-06,
+            "category": "ALLOWED",
+            "is_unexpected": false
+          },
+          {
+            "geom1": "table_top",
+            "geom2": "cube_blue_geom",
+            "body1": "table",
+            "body2": "cube_blue",
+            "dist": -2.2194594777834817e-06,
+            "category": "ALLOWED",
+            "is_unexpected": false
+          },
+          {
+            "geom1": "table_top",
+            "geom2": "cube_blue_geom",
+            "body1": "table",
+            "body2": "cube_blue",
+            "dist": -2.219458949928596e-06,
+            "category": "ALLOWED",
+            "is_unexpected": false
+          },
+          {
+            "geom1": "table_top",
+            "geom2": "cube_blue_geom",
+            "body1": "table",
+            "body2": "cube_blue",
+            "dist": -2.2194589171415693e-06,
+            "category": "ALLOWED",
+            "is_unexpected": false
+          },
+          {
+            "geom1": "table_top",
+            "geom2": "cube_green_geom",
+            "body1": "table",
+            "body2": "cube_green",
+            "dist": -2.219459409789682e-06,
+            "category": "ALLOWED",
+            "is_unexpected": false
+          },
+          {
+            "geom1": "table_top",
+            "geom2": "cube_green_geom",
+            "body1": "table",
+            "body2": "cube_green",
+            "dist": -2.2194593584526907e-06,
+            "category": "ALLOWED",
+            "is_unexpected": false
+          },
+          {
+            "geom1": "table_top",
+            "geom2": "cube_green_geom",
+            "body1": "table",
+            "body2": "cube_green",
+            "dist": -2.219458985121491e-06,
+            "category": "ALLOWED",
+            "is_unexpected": false
+          },
+          {
+            "geom1": "table_top",
+            "geom2": "cube_green_geom",
+            "body1": "table",
+            "body2": "cube_green",
+            "dist": -2.2194590364584826e-06,
+            "category": "ALLOWED",
+            "is_unexpected": false
+          },
+          {
+            "geom1": "container_base",
+            "geom2": "cube_yellow_geom",
+            "body1": "container",
+            "body2": "cube_yellow",
+            "dist": -2.2194585080403107e-06,
+            "category": "ALLOWED",
+            "is_unexpected": false
+          },
+          {
+            "geom1": "container_base",
+            "geom2": "cube_yellow_geom",
+            "body1": "container",
+            "body2": "cube_yellow",
+            "dist": -2.2194585081534226e-06,
+            "category": "ALLOWED",
+            "is_unexpected": false
+          },
+          {
+            "geom1": "container_base",
+            "geom2": "cube_yellow_geom",
+            "body1": "container",
+            "body2": "cube_yellow",
+            "dist": -2.2194598868830056e-06,
+            "category": "ALLOWED",
+            "is_unexpected": false
+          },
+          {
+            "geom1": "container_base",
+            "geom2": "cube_yellow_geom",
+            "body1": "container",
+            "body2": "cube_yellow",
+            "dist": -2.2194598867698937e-06,
+            "category": "ALLOWED",
+            "is_unexpected": false
+          }
+        ],
+        "robot_state_after": {
+          "joint_positions": [
+            0.30592,
+            0.42524,
+            0.14775,
+            -2.38471,
+            -0.16244,
+            2.79018,
+            -0.19117
+          ],
+          "end_effector_position": [
+            0.43932,
+            0.22807,
+            0.14452
+          ],
+          "gripper_state": [
+            0.03273,
+            0.03272
+          ],
+          "simulation_time": 8.794
+        },
+        "warnings": [],
+        "reason": "Unexpected ROBOT_ENV collision between container (container_wall_back) and right_finger (geom_76) (dist=-0.00002 m)."
+      }
+    }
+  ],
+  "reason": "Task task_02 (cube_green) failed: Unexpected ROBOT_ENV collision between container (container_wall_back) and right_finger (geom_76) (dist=-0.00002 m).",
+  "log_path": null
+}

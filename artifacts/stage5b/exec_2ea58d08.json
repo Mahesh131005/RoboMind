@@ -1,0 +1,204 @@
+{
+  "execution_id": "exec_2ea58d08",
+  "plan_id": "plan_89792110",
+  "success": true,
+  "status": "SUCCESS",
+  "original_instruction": "Move the blue cube next to the green cube",
+  "completed_tasks": 1,
+  "total_tasks": 1,
+  "completed_actions": [
+    "step_001",
+    "step_002",
+    "step_003",
+    "step_004",
+    "step_005",
+    "step_006",
+    "step_007",
+    "step_008",
+    "step_009"
+  ],
+  "task_results": [
+    {
+      "task_id": "task_01",
+      "result": {
+        "success": true,
+        "status": "SUCCESS",
+        "operation": "PICK_AND_PLACE",
+        "object_id": "cube_blue",
+        "planned_grasp_pos": [
+          0.5538284220698132,
+          -0.13523475652699923,
+          0.128
+        ],
+        "planned_placement_pos": [
+          0.49313645136125284,
+          0.1117468766134144,
+          0.025
+        ],
+        "observed_initial_pos": [
+          0.5538284220698132,
+          -0.13523475652699923,
+          0.025
+        ],
+        "observed_lifted_pos": [
+          0.5518965143885671,
+          -0.1470781729880789,
+          0.20028121995470413
+        ],
+        "observed_final_pos": [
+          0.48655879587153006,
+          0.11495391121617193,
+          0.025
+        ],
+        "placement_error_m": 0.0073178290964441344,
+        "grasp_verified": true,
+        "placement_verified": true,
+        "grasp_duration_s": 0.748954099995899,
+        "place_duration_s": 0.9908230000000913,
+        "gripper_opening_width_m": 0.0800000001634242,
+        "ik_results": [
+          {
+            "stage": "approach_1",
+            "success": true,
+            "position_error_m": 7.06821897433168e-05,
+            "orientation_error_rad": 1.230096863727289e-05,
+            "iterations": 2
+          },
+          {
+            "stage": "descend_1",
+            "success": true,
+            "position_error_m": 0.0006745815053594972,
+            "orientation_error_rad": 0.0001632917789177006,
+            "iterations": 1
+          },
+          {
+            "stage": "lift_1",
+            "success": true,
+            "position_error_m": 0.0008604121826025673,
+            "orientation_error_rad": 0.00031486930673884674,
+            "iterations": 1
+          },
+          {
+            "stage": "transit",
+            "success": true,
+            "position_error_m": 0.0009055985305591281,
+            "orientation_error_rad": 0.00015704570943268786,
+            "iterations": 1
+          },
+          {
+            "stage": "descend_to_place",
+            "success": true,
+            "position_error_m": 8.459206636074819e-05,
+            "orientation_error_rad": 8.53707863415728e-06,
+            "iterations": 2
+          },
+          {
+            "stage": "retreat",
+            "success": true,
+            "position_error_m": 0.0006731511527160779,
+            "orientation_error_rad": 0.00025762339637795835,
+            "iterations": 1
+          },
+          {
+            "stage": "return_home",
+            "success": true,
+            "position_error_m": 0.0003262633768569111,
+            "orientation_error_rad": 6.331068539046243e-05,
+            "iterations": 2
+          }
+        ],
+        "trajectory_results": [
+          {
+            "stage": "approach_1",
+            "status": "COMPLETED",
+            "success": true,
+            "position_error_m": 0.0006482070546208328,
+            "steps_executed": 863,
+            "max_tracking_error_rad": 0.10119234866476523,
+            "stop_reason": null
+          },
+          {
+            "stage": "descend_1",
+            "status": "COMPLETED",
+            "success": true,
+            "position_error_m": 0.0013316765360054858,
+            "steps_executed": 531,
+            "max_tracking_error_rad": 0.05502427446143732,
+            "stop_reason": null
+          },
+          {
+            "stage": "lift_1",
+            "status": "COMPLETED",
+            "success": true,
+            "position_error_m": 0.0017350477059496726,
+            "steps_executed": 531,
+            "max_tracking_error_rad": 0.07209731548597714,
+            "stop_reason": null
+          },
+          {
+            "stage": "transit",
+            "status": "COMPLETED",
+            "success": true,
+            "position_error_m": 0.0012733663817971895,
+            "steps_executed": 781,
+            "max_tracking_error_rad": 0.061867319532076914,
+            "stop_reason": null
+          },
+          {
+            "stage": "descend_to_place",
+            "status": "COMPLETED",
+            "success": true,
+            "position_error_m": 0.0013169824321201964,
+            "steps_executed": 531,
+            "max_tracking_error_rad": 0.08702178880837474,
+            "stop_reason": null
+          },
+          {
+            "stage": "retreat",
+            "status": "COMPLETED",
+            "success": true,
+            "position_error_m": 0.0014331294250702978,
+            "steps_executed": 531,
+            "max_tracking_error_rad": 0.06640636904240119,
+            "stop_reason": null
+          },
+          {
+            "stage": "return_home",
+            "status": "COMPLETED",
+            "success": true,
+            "position_error_m": 0.000888511747449013,
+            "steps_executed": 850,
+            "max_tracking_error_rad": 0.10270827270159333,
+            "stop_reason": null
+          }
+        ],
+        "contact_events": [],
+        "robot_state_after": {
+          "joint_positions": [
+            0.0182,
+            0.00402,
+            -0.01792,
+            -1.58078,
+            -0.00021,
+            1.57264,
+            -0.78492
+          ],
+          "end_effector_position": [
+            0.55558,
+            0.00015,
+            0.61772
+          ],
+          "gripper_state": [
+            0.04,
+            0.04
+          ],
+          "simulation_time": 10.366
+        },
+        "warnings": [],
+        "reason": "Placement verified via camera (xy_err=0.73 cm, z_err=0.00 cm)."
+      }
+    }
+  ],
+  "reason": null,
+  "log_path": null
+}

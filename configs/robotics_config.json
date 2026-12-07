@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0.0",
+  "gripper": {
+    "open_width_m": 0.080,
+    "closed_width_m": 0.000,
+    "max_opening_m": 0.080,
+    "min_opening_m": 0.000,
+    "width_tolerance_m": 0.004,
+    "finger_sync_tolerance_m": 0.002,
+    "timeout_s": 0.8,
+    "settle_steps": 200,
+    "min_cube_hold_width_m": 0.015,
+    "require_both_fingers_contact": true
+  },
+  "grasp": {
+    "hand_to_fingertip_center_z_m": 0.103,
+    "hand_to_fingertip_bottom_z_m": 0.1114,
+    "pre_grasp_clearance_z_m": 0.130,
+    "lift_height_z_m": 0.180,
+    "transit_clearance_z_m": 0.200,
+    "place_release_clearance_z_m": 0.011,
+    "retreat_clearance_z_m": 0.150,
+    "table_top_z": 0.0,
+    "cube_size_m": 0.050,
+    "min_finger_table_clearance_m": 0.010,
+    "place_release_open_margin_m": 0.006,
+    "finger_outer_housing_m": 0.0267,
+    "finger_perp_half_width_m": 0.0105,
+    "hand_to_housing_bottom_z_m": 0.0709
+  },
+  "manipulation": {
+    "max_pick_retries": 1,
+    "lift_verification_min_dz_m": 0.040,
+    "placement_verification_xy_tol_m": 0.045,
+    "placement_verification_z_tol_m": 0.035,
+    "settle_steps_after_release": 150,
+    "approach_duration_s": 1.2,
+    "descend_duration_s": 0.9,
+    "lift_duration_s": 0.9,
+    "transit_duration_s": 1.4,
+    "place_duration_s": 0.9,
+    "retreat_duration_s": 0.9
+  }
+}
